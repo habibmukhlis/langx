@@ -28,7 +28,7 @@ describe('meetingIcs', () => {
   it('keys the event so accepting twice updates one entry', () => {
     expect(
       meetingIcs({ uid: 'abc', startsAt: START, durationMinutes: 15, summary: 'x' }, NOW),
-    ).toContain('UID:abc@langx.io')
+    ).toContain('UID:abc@tarseen.alhaq.uk')
   })
 
   /** An unescaped comma or newline ends the property and eats the rest of the sentence. */

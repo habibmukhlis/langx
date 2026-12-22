@@ -83,7 +83,7 @@ export const es: Localized<EnMessages> = {
     proTitle: 'Llega más lejos con Pro',
     proButton: 'Ver qué añade Pro',
     inviteTitle: 'Aprende con un amigo',
-    guestTitle: 'Haz tuyo LangX',
+    guestTitle: 'Haz tuyo Tarseen',
     guestBody:
       'Con una cuenta puedes escribir a la gente, mantener una racha y guardar lo que aprendes en Echo.',
     streakRow: {
@@ -122,7 +122,7 @@ export const es: Localized<EnMessages> = {
     sourceCamera: 'Hacer una foto',
     sourceLibrary: 'Elegir de la galería',
     cameraTitle: 'Cámara',
-    cameraPermission: 'LangX necesita permiso para usar tu cámara.',
+    cameraPermission: 'Tarseen necesita permiso para usar tu cámara.',
   },
   avatar: {
     default: {
@@ -152,7 +152,7 @@ export const es: Localized<EnMessages> = {
     saved: 'Guardado',
     saveFailed: 'No se pudo guardar',
     saveDenied:
-      'LangX necesita permiso para añadir fotos y vídeos a tu galería. Puedes darlo en Ajustes.',
+      'Tarseen necesita permiso para añadir fotos y vídeos a tu galería. Puedes darlo en Ajustes.',
   },
   viewOnce: {
     modeHeading: 'Cómo lo ve la otra persona',
@@ -191,8 +191,8 @@ export const es: Localized<EnMessages> = {
     openFailed: 'No se pudo abrir. Inténtalo de nuevo.',
     onlyRecipient: 'Solo la persona a la que se lo enviaste puede abrirlo.',
     report: 'Denunciar',
-    cameraPermission: 'LangX necesita permiso para usar tu cámara.',
-    microphonePermission: 'LangX necesita tu micrófono para grabar un vídeo con sonido.',
+    cameraPermission: 'Tarseen necesita permiso para usar tu cámara.',
+    microphonePermission: 'Tarseen necesita tu micrófono para grabar un vídeo con sonido.',
     cameraUnavailable:
       'La cámara no está disponible aquí. Elige una foto o un vídeo de tu galería.',
     captureFailed: 'No se pudo hacer. Inténtalo de nuevo.',
@@ -326,7 +326,7 @@ export const es: Localized<EnMessages> = {
       'Para ti se ajusta a tus idiomas, Activos muestra a quien acaba de estar aquí, Cerca funciona cuando compartes tu ubicación y Nuevos muestra a quien acaba de unirse.',
     discoverCardTitle: 'Empieza aquí',
     discoverCardBody:
-      'Abre a cualquiera para leer su perfil. Saludar primero es como empieza casi todo intercambio en LangX.',
+      'Abre a cualquiera para leer su perfil. Saludar primero es como empieza casi todo intercambio en Tarseen.',
     tabChatsTitle: 'Donde llegan las respuestas',
     tabEchoTitle: 'Echo',
     tabEchoBody: 'Guarda una frase de cualquier chat y volverá hasta que te la sepas.',
@@ -739,13 +739,13 @@ export const es: Localized<EnMessages> = {
 
   location: {
     useMyLocation: 'Usar mi ubicación',
-    deniedTitle: 'La ubicación está desactivada para LangX',
+    deniedTitle: 'La ubicación está desactivada para Tarseen',
     openSettings: 'Abrir ajustes',
     failedTitle: 'No pudimos leer tu ubicación',
     noCountry: 'No pudimos saber de qué país se trata.',
     countryUpdated: 'País actualizado.',
     denied:
-      'LangX necesita permiso de ubicación para esto. Puedes concederlo en los ajustes de tu dispositivo.',
+      'Tarseen necesita permiso de ubicación para esto. Puedes concederlo en los ajustes de tu dispositivo.',
     disabled: 'Los servicios de ubicación están desactivados en este dispositivo.',
     unavailable: 'No se pudo obtener la ubicación ahora mismo. Inténtalo en un momento.',
     unavailableTitle: 'Ubicación no disponible',
@@ -755,29 +755,29 @@ export const es: Localized<EnMessages> = {
       rowBody: 'Dónde activarlo y qué hacer si tu teléfono dejó de preguntar.',
       grantedTitle: 'La ubicación está activada',
       grantedBody:
-        'LangX puede leer tu posición aproximada mientras la usas. Puedes retirarlo cuando quieras desde los ajustes del dispositivo.',
-      askableTitle: 'LangX necesita tu ubicación',
+        'Tarseen puede leer tu posición aproximada mientras la usas. Puedes retirarlo cuando quieras desde los ajustes del dispositivo.',
+      askableTitle: 'Tarseen necesita tu ubicación',
       askableBody:
         'Cerca ordena a la gente por lo lejos que está, más o menos. No se guarda nada preciso y nadie ve más que una distancia aproximada.',
       allow: 'Permitir ubicación',
       blockedTitle: 'Tu dispositivo no volverá a preguntar',
       blockedBody:
-        'Se denegó la ubicación a LangX, así que la app ya no puede mostrar el diálogo de permiso. Aun así puedes concederlo en los ajustes del dispositivo.',
+        'Se denegó la ubicación a Tarseen, así que la app ya no puede mostrar el diálogo de permiso. Aun así puedes concederlo en los ajustes del dispositivo.',
       iosStep1: 'Abre Ajustes',
-      iosStep2: 'Busca LangX en la lista',
+      iosStep2: 'Busca Tarseen en la lista',
       iosStep3: 'Toca Ubicación y elige “Al usar la app”',
       androidStep1: 'Abre Ajustes',
-      androidStep2: 'Ve a Aplicaciones → LangX',
+      androidStep2: 'Ve a Aplicaciones → Tarseen',
       androidStep3: 'Toca Permisos → Ubicación',
       androidStep4: 'Elige “Permitir solo mientras se usa la app”',
       servicesOffTitle: 'La ubicación está desactivada en este dispositivo',
       servicesOffBodyIos:
-        'LangX tiene permiso, pero la Localización está apagada para todo el teléfono. Vuelve a activarla en Ajustes → Privacidad y seguridad → Localización.',
+        'Tarseen tiene permiso, pero la Localización está apagada para todo el teléfono. Vuelve a activarla en Ajustes → Privacidad y seguridad → Localización.',
       servicesOffBodyAndroid:
-        'LangX tiene permiso, pero la ubicación está apagada para todo el dispositivo. Vuelve a activarla en Ajustes → Ubicación.',
+        'Tarseen tiene permiso, pero la ubicación está apagada para todo el dispositivo. Vuelve a activarla en Ajustes → Ubicación.',
       webTitle: 'Esto lo decide tu navegador',
       webBody:
-        'Aquí el permiso de ubicación es del navegador, no de LangX. Busca el icono de ubicación en la barra de direcciones o permite la ubicación en los ajustes de este sitio.',
+        'Aquí el permiso de ubicación es del navegador, no de Tarseen. Busca el icono de ubicación en la barra de direcciones o permite la ubicación en los ajustes de este sitio.',
       howTo: 'Cómo activarla',
     },
   },
@@ -785,7 +785,7 @@ export const es: Localized<EnMessages> = {
   suspended: {
     title: 'Tu cuenta está suspendida',
     untilBody:
-      'Una persona revisó un reporte sobre tu cuenta. No puedes usar LangX hasta el {until}, y tu perfil no aparece en Descubrir ni en la búsqueda.',
+      'Una persona revisó un reporte sobre tu cuenta. No puedes usar Tarseen hasta el {until}, y tu perfil no aparece en Descubrir ni en la búsqueda.',
     permanentBody:
       'Una persona revisó un reporte sobre tu cuenta, y queda suspendida de forma permanente. Tu perfil no aparece en Descubrir ni en la búsqueda.',
     reasonLabel: 'Motivo',
@@ -816,18 +816,18 @@ export const es: Localized<EnMessages> = {
 
   gate: {
     maintenanceTitle: 'Volvemos enseguida',
-    maintenanceBody: 'LangX no está disponible mientras terminamos unos ajustes.',
+    maintenanceBody: 'Tarseen no está disponible mientras terminamos unos ajustes.',
     maintenanceUntil: '{message}\n\nVuelta prevista: {until}',
     updateTitle: 'Actualiza para continuar',
     updateBody:
-      'Esta versión de LangX ya no es compatible. Actualiza a la última para seguir usándola.',
+      'Esta versión de Tarseen ya no es compatible. Actualiza a la última para seguir usándola.',
   },
 
   update: {
     downloaded: 'Hay una nueva versión lista.',
     restart: 'Reiniciar ahora',
     bannerTitle: 'Nueva versión disponible',
-    bannerBody: 'Actualiza para tener lo último de LangX.',
+    bannerBody: 'Actualiza para tener lo último de Tarseen.',
     dismiss: 'Descartar',
   },
 
@@ -888,8 +888,8 @@ export const es: Localized<EnMessages> = {
     haveAccount: '¿Ya tienes cuenta? ',
     createAccount: 'Crea tu cuenta',
     minimumAge: {
-      one: 'Debes tener {count} año o más para usar LangX.',
-      other: 'Debes tener {count} años o más para usar LangX.',
+      one: 'Debes tener {count} año o más para usar Tarseen.',
+      other: 'Debes tener {count} años o más para usar Tarseen.',
     },
     acceptTerms: 'He leído y acepto los',
     acceptTermsAnd: ' y la ',
@@ -924,11 +924,11 @@ export const es: Localized<EnMessages> = {
       other:
         'Ese enlace de acceso ya se usó o caducó. Pide uno nuevo y tócalo antes de {count} minutos.',
     },
-    openLinkTitle: 'Entrar en LangX',
+    openLinkTitle: 'Entrar en Tarseen',
     openLinkBody:
       'Has abierto un enlace de acceso. Toca el botón para terminar de iniciar sesión en este dispositivo.',
     openLinkButton: 'Entrar',
-    openInApp: 'Abrir en la app de LangX',
+    openInApp: 'Abrir en la app de Tarseen',
     verifyLinkTitle: 'Confirma tu correo',
     verifyLinkBody:
       'Has abierto un enlace de verificación. Toca el botón para terminar de configurar tu cuenta en este dispositivo.',
@@ -973,8 +973,8 @@ export const es: Localized<EnMessages> = {
     nameFromSignUp: 'De tu registro. Cámbialo si quieres.',
     aboutYouOptional: 'Sobre ti (opcional)',
     tooYoung: {
-      one: 'LangX es para personas de {count} año o más.',
-      other: 'LangX es para personas de {count} años o más.',
+      one: 'Tarseen es para personas de {count} año o más.',
+      other: 'Tarseen es para personas de {count} años o más.',
     },
     photo: {
       picker: { title: 'O elige otra cara dibujada', keep: 'Quedarme con esta cara' },
@@ -984,7 +984,7 @@ export const es: Localized<EnMessages> = {
       'Te hemos dibujado una cara. Una foto real hace mucho más probable que alguien te salude, y la bio también es opcional.',
     drawnFace: 'Dibujada para ti. Se queda hasta que una foto la sustituya.',
     photoUnavailable: 'Fotos no disponibles',
-    photoPermission: 'LangX necesita acceso a tus fotos para poner una imagen.',
+    photoPermission: 'Tarseen necesita acceso a tus fotos para poner una imagen.',
     photoUploadFailed: 'Esa imagen no se subió. Puedes reintentarlo o saltarlo.',
     addPhoto: 'Añadir foto',
     changePhoto: 'Cambiar foto',
@@ -996,11 +996,11 @@ export const es: Localized<EnMessages> = {
     handleTitle: 'Elige un nombre de usuario',
     handlePlaceholder: 'alex',
     handleReserved: '@{handle} está reservado para ti',
-    handleReservedBody: 'Tu nombre de usuario del antiguo LangX. Puedes reclamarlo una vez.',
+    handleReservedBody: 'Tu nombre de usuario del antiguo Tarseen. Puedes reclamarlo una vez.',
     handleAvailable: '@{handle} está libre ✓',
     handleTaken: '@{handle} ya está cogido',
     handleCheckFailed: 'No se pudo comprobar ese nombre de usuario. Toca para reintentar.',
-    startUsing: 'Empezar a usar LangX',
+    startUsing: 'Empezar a usar Tarseen',
     profileFailed: 'No se pudo crear tu perfil. Inténtalo de nuevo.',
     doneTitle: 'Ya estás dentro',
     doneHandle: '@{handle} es tuyo.',
@@ -1022,14 +1022,14 @@ export const es: Localized<EnMessages> = {
   welcomeBack: {
     restoringTitle: 'Restaurando tu perfil',
     restoringBody:
-      'Tu cuenta de LangX está volviendo: tus idiomas, tus fotos y tu racha. Puede tardar un momento; no salgas de esta pantalla.',
+      'Tu cuenta de Tarseen está volviendo: tus idiomas, tus fotos y tu racha. Puede tardar un momento; no salgas de esta pantalla.',
     startExploring: 'Empieza a explorar',
     title: 'Bienvenido de nuevo',
     subtitle: 'Esto es lo que ha venido contigo.',
     handleTitle: '@{handle}',
     handleBody: 'Tu nombre de usuario vuelve a ser tuyo: nadie más pudo cogerlo.',
     handleBodyChoose:
-      'Este nombre te lo puso el LangX antiguo. Nadie más puede cogerlo, pero tú puedes elegir el tuyo.',
+      'Este nombre te lo puso el Tarseen antiguo. Nadie más puede cogerlo, pero tú puedes elegir el tuyo.',
     handleChoose: 'Elegir el mío',
     conversations: {
       one: '{count} conversación recuperada',
@@ -1085,34 +1085,34 @@ export const es: Localized<EnMessages> = {
     primingBody:
       'Cuando alguien te escribe, un aviso a las {hour}:00 si tu racha está a punto de romperse, y una vez al día cuánta gente vio tu perfil.',
     notNow: 'Ahora no',
-    microphonePermission: 'LangX necesita acceso al micrófono para grabar un mensaje de voz.',
+    microphonePermission: 'Tarseen necesita acceso al micrófono para grabar un mensaje de voz.',
     guide: {
       title: 'Permiso de notificaciones',
       rowTitle: 'Permiso de notificaciones',
       rowBody: 'Dónde activar las notificaciones y qué hacer si tu teléfono dejó de preguntar.',
       grantedTitle: 'Las notificaciones están activadas',
       grantedBody:
-        'Este teléfono puede recibir notificaciones de LangX. Cuáles recibes es la lista de la pantalla anterior, y puedes retirar el permiso cuando quieras desde los ajustes del dispositivo.',
-      askableTitle: 'LangX todavía no puede avisarte',
+        'Este teléfono puede recibir notificaciones de Tarseen. Cuáles recibes es la lista de la pantalla anterior, y puedes retirar el permiso cuando quieras desde los ajustes del dispositivo.',
+      askableTitle: 'Tarseen todavía no puede avisarte',
       askableBody:
         'Cuando llega un mensaje, un aviso por la tarde si tu racha está a punto de romperse, y una vez al día cuánta gente miró tu perfil. Nada se envía mientras estás leyendo un chat.',
       allow: 'Permitir notificaciones',
       blockedTitle: 'Tu dispositivo no volverá a preguntar',
       blockedBody:
-        'Se denegaron las notificaciones a LangX, así que la app ya no puede mostrar el diálogo de permiso. Aun así puedes activarlas en los ajustes del dispositivo.',
+        'Se denegaron las notificaciones a Tarseen, así que la app ya no puede mostrar el diálogo de permiso. Aun así puedes activarlas en los ajustes del dispositivo.',
       iosStep1: 'Abre Ajustes',
-      iosStep2: 'Busca LangX en la lista',
+      iosStep2: 'Busca Tarseen en la lista',
       iosStep3: 'Toca Notificaciones y activa “Permitir notificaciones”',
       androidStep1: 'Abre Ajustes',
-      androidStep2: 'Ve a Aplicaciones → LangX',
+      androidStep2: 'Ve a Aplicaciones → Tarseen',
       androidStep3: 'Toca Notificaciones',
-      androidStep4: 'Activa “Todas las notificaciones de LangX”',
+      androidStep4: 'Activa “Todas las notificaciones de Tarseen”',
       silencedTitle: 'Silenciadas en este teléfono',
       silencedBody:
-        'Tu dispositivo permite las notificaciones, pero en LangX están desactivadas para este teléfono. Vuelve a activar “Notificaciones en este teléfono”, una pantalla más arriba: tus otros dispositivos no se ven afectados en ningún caso.',
+        'Tu dispositivo permite las notificaciones, pero en Tarseen están desactivadas para este teléfono. Vuelve a activar “Notificaciones en este teléfono”, una pantalla más arriba: tus otros dispositivos no se ven afectados en ningún caso.',
       webTitle: 'No hay push en el navegador',
       webBody:
-        'Las notificaciones te llegan en la app de LangX para iPhone o Android. Aquí no hay nada que activar.',
+        'Las notificaciones te llegan en la app de Tarseen para iPhone o Android. Aquí no hay nada que activar.',
       openSettings: 'Abrir ajustes',
     },
   },
@@ -1189,8 +1189,8 @@ export const es: Localized<EnMessages> = {
       other: 'Te quedan {count} de {total} chats nuevos hoy',
     },
     chatsLeftNote: 'Las respuestas nunca cuentan.',
-    newOnLangx: 'Nuevos en LangX',
-    helloNewcomer: 'Saluda a {name}, que acaba de llegar a LangX',
+    newOnLangx: 'Nuevos en Tarseen',
+    helloNewcomer: 'Saluda a {name}, que acaba de llegar a Tarseen',
     repliesWithinDay: 'Suele responder en menos de un día',
     changeFilters: 'Cambiar filtros',
   },
@@ -1347,12 +1347,12 @@ export const es: Localized<EnMessages> = {
     meetingDeclined: 'Rechazada',
     meetingCancelled: 'Retirada',
     meetingAddToCalendar: 'Añadir al calendario',
-    meetingSummary: 'LangX con {name}',
+    meetingSummary: 'Tarseen con {name}',
     meetingCalendarFailed: 'No se pudo añadir esto a un calendario desde aquí.',
     meetingCalendarAdded: 'Añadido a tu calendario',
     meetingCalendarPermissionTitle: 'Acceso al calendario',
     meetingCalendarPermission:
-      'LangX necesita permiso para añadir la sesión. Puedes activarlo en Ajustes.',
+      'Tarseen necesita permiso para añadir la sesión. Puedes activarlo en Ajustes.',
     meetingCalendarNone: 'No hay ningún calendario en este dispositivo donde añadirlo.',
     meetingYourTime: '{time} en tu hora',
     meetingTheirTime: '{time} en la suya',
@@ -1417,8 +1417,8 @@ export const es: Localized<EnMessages> = {
     rewardBothAmount: { one: '+{count} para los dos', other: '+{count} para los dos' },
     rewardStreak: { one: 'Racha de {count} día', other: 'Racha de {count} días' },
     celebrateStreakBody: {
-      one: 'Has practicado en LangX {count} día seguido.',
-      other: 'Has practicado en LangX {count} días seguidos.',
+      one: 'Has practicado en Tarseen {count} día seguido.',
+      other: 'Has practicado en Tarseen {count} días seguidos.',
     },
     celebrateStreakNote: { one: 'token por llegar aquí', other: 'tokens por llegar aquí' },
     rewardAnnounceJoin: '{said}. {next}',
@@ -1466,7 +1466,7 @@ export const es: Localized<EnMessages> = {
     attachmentFailed: 'Ese adjunto no se pudo enviar. Inténtalo de nuevo.',
     photosTitle: 'Fotos',
     dropToAttach: 'Suelta para adjuntar',
-    photosPermission: 'LangX necesita permiso para abrir tu galería.',
+    photosPermission: 'Tarseen necesita permiso para abrir tu galería.',
     microphoneTitle: 'Micrófono',
     translationUnavailable: 'Traducción no disponible',
     translationQuota:
@@ -1480,7 +1480,7 @@ export const es: Localized<EnMessages> = {
     wordTranslationFailed: 'No se pudo traducir esa palabra ahora mismo.',
     wordSeePlans: 'Ver los planes',
     sayHello: 'Saluda a {name}…',
-    newcomerHelloFree: 'Acaba de llegar a LangX: este saludo no cuenta para tus chats nuevos.',
+    newcomerHelloFree: 'Acaba de llegar a Tarseen: este saludo no cuenta para tus chats nuevos.',
     topicsShuffle: 'Otros temas',
     topicChip: 'Tema para conversar: {topic}',
     topics: {
@@ -1662,7 +1662,7 @@ export const es: Localized<EnMessages> = {
 
   moderation: {
     title: 'Moderación',
-    lead: 'Denuncias abiertas sobre las que puedes decidir. El equipo de LangX revisa cada decisión, con el motivo que des.',
+    lead: 'Denuncias abiertas sobre las que puedes decidir. El equipo de Tarseen revisa cada decisión, con el motivo que des.',
     empty: 'Ahora no hay denuncias abiertas. Gracias por mirar.',
     aboutPost: 'Publicación',
     aboutComment: 'Comentario',
@@ -1834,7 +1834,7 @@ export const es: Localized<EnMessages> = {
     photoAttached: 'Foto adjunta',
     videoAttached: 'Vídeo adjunto',
     voiceAttached: 'Nota de voz adjunta',
-    photosPermission: 'LangX necesita acceso a tus fotos y vídeos para adjuntar uno.',
+    photosPermission: 'Tarseen necesita acceso a tus fotos y vídeos para adjuntar uno.',
     attachmentFailed: 'El archivo adjunto no se subió. Inténtalo de nuevo.',
     mediaQuota: 'Has alcanzado el límite de archivos adjuntos de hoy.',
     correctionsEmptyTitle: 'Aún no hay correcciones',
@@ -1955,7 +1955,7 @@ export const es: Localized<EnMessages> = {
     proSheetBody: '{name} tiene {plan}. Esto es lo que añade al plan gratuito:',
     modSheetTitle: '¿Qué es un moderador?',
     modSheetBody:
-      '{name} es moderador — un miembro que ayuda a que LangX siga siendo amable. Esto es lo que hace:',
+      '{name} es moderador — un miembro que ayuda a que Tarseen siga siendo amable. Esto es lo que hace:',
     modSheetReportsTitle: 'Revisa reportes',
     modSheetReportsBody: 'Lee lo que reportan los miembros y decide qué pasa después.',
     modSheetSuspendTitle: 'Advierte y suspende',
@@ -1965,7 +1965,7 @@ export const es: Localized<EnMessages> = {
     },
     modSheetHideTitle: 'Oculta publicaciones y comentarios',
     modSheetHideBody: 'Todo lo que rompa las normas de la comunidad.',
-    modSheetReviewed: 'El equipo de LangX revisa cada decisión de un moderador.',
+    modSheetReviewed: 'El equipo de Tarseen revisa cada decisión de un moderador.',
     modSheetApply: '¿Quieres ser moderador?',
     modSheetRequirement: {
       one: 'Para postularte necesitas una racha de {count} día.',
@@ -2028,10 +2028,10 @@ export const es: Localized<EnMessages> = {
     previewProfile: 'Ver mi perfil',
     previewProfileBody: 'Mira tu perfil como lo ven los demás',
     shareProfile: 'Compartir mi perfil',
-    shareMessage: 'Practica idiomas conmigo en LangX: {url}',
+    shareMessage: 'Practica idiomas conmigo en Tarseen: {url}',
     badges: 'Insignias',
     invite: 'Invitar a alguien',
-    inviteBody: 'Gana tokens cuando tenga una conversación de verdad en LangX',
+    inviteBody: 'Gana tokens cuando tenga una conversación de verdad en Tarseen',
     dayStreak: 'Racha diaria',
     followsTitle: 'Seguidores y seguidos',
     hiddenFromOthers: 'Oculto para los demás',
@@ -2064,10 +2064,10 @@ export const es: Localized<EnMessages> = {
     firstWeekFoot: 'Tu racha, tus números y tus insignias aparecerán aquí en cuanto empiecen.',
   },
   howItWorks: {
-    title: 'Cómo funciona LangX',
+    title: 'Cómo funciona Tarseen',
     featuresSection: 'Funciones para aprender',
     gotIt: 'Entendido',
-    whatTitle: 'Qué es LangX',
+    whatTitle: 'Qué es Tarseen',
     whatBody:
       'Un lugar para practicar un idioma con quienes lo hablan. Todas las personas con las que te emparejas son nativas en un idioma que aprendes y aprenden uno que tú hablas: tú enseñas el tuyo, ellas el suyo, y ambos mejoráis.',
     whatBody2:
@@ -2081,10 +2081,10 @@ export const es: Localized<EnMessages> = {
     helpPatient: 'Ten paciencia. Tú también estás aprendiendo.',
     rulesTitle: 'Comportamientos inaceptables',
     rulesLead:
-      'LangX es para practicar un idioma. Cualquiera de estas cosas puede hacer que una cuenta se suspenda o se elimine para siempre.',
+      'Tarseen es para practicar un idioma. Cualquiera de estas cosas puede hacer que una cuenta se suspenda o se elimine para siempre.',
     rulesHarassment: 'Acoso, o insistir cuando alguien ya ha dejado de responder',
     rulesHate: 'Discurso de odio e insultos',
-    rulesSexual: 'Contenido sexual e insinuaciones no deseadas: LangX no es una app de citas',
+    rulesSexual: 'Contenido sexual e insinuaciones no deseadas: Tarseen no es una app de citas',
     rulesMinors: 'Cualquier cosa que sexualice a un menor',
     rulesImpersonation: 'Hacerse pasar por otra persona o mentir sobre tu edad',
     rulesPrivate: 'Publicar información privada de otra persona',
@@ -2115,7 +2115,7 @@ export const es: Localized<EnMessages> = {
       'Comparte una foto, un vídeo o una frase. ¿Quieres ayuda? Marca Necesito corrección o Necesito pronunciación y un hablante nativo responderá. Luego haz lo mismo por otra persona.',
     streakTitle: 'Rachas y tokens',
     streakBody:
-      'Abrir LangX cada día mantiene viva tu racha. Hablar y enseñar dan tokens, que puedes gastar en congelar la racha o en un nuevo detalle para tu perfil.',
+      'Abrir Tarseen cada día mantiene viva tu racha. Hablar y enseñar dan tokens, que puedes gastar en congelar la racha o en un nuevo detalle para tu perfil.',
     discoverTitle: 'Encuentra un compañero',
     discoverBody:
       'Todas las personas en Descubrir hablan un idioma que aprendes y aprenden uno que tú hablas. Para ti se ajusta a tus idiomas, Activos muestra quién acaba de pasar por aquí, Cerca usa tu ubicación cuando la compartes y Nuevos muestra quién acaba de unirse. Abre un perfil y saluda: así empieza casi cada intercambio aquí.',
@@ -2260,7 +2260,7 @@ export const es: Localized<EnMessages> = {
   },
   kitchen: {
     title: 'Nuestra cocina',
-    intro: 'Donde se hace LangX, y quienes lo hacen.',
+    intro: 'Donde se hace Tarseen, y quienes lo hacen.',
     dataCredit: 'Nombres de lugares de GeoNames, con licencia CC BY 4.0.',
     footer: 'Hecho en abierto, por quienes lo usan.',
     contributors: 'Colaboradores',
@@ -2271,7 +2271,7 @@ export const es: Localized<EnMessages> = {
     patron: 'Hazte mecenas',
     sponsor: 'Patrocínanos en GitHub',
     followX: 'Síguenos en X',
-    token: 'LangX Token',
+    token: 'Tarseen Token',
     tokenWebsite: 'Web del token',
     litepaper: 'Litepaper',
     about: 'Sobre nosotros',
@@ -2291,7 +2291,7 @@ export const es: Localized<EnMessages> = {
   transparency: {
     page: {
       title: 'Transparencia',
-      tagline: 'LangX se hace a la vista: el código es público, y los números también.',
+      tagline: 'Tarseen se hace a la vista: el código es público, y los números también.',
       factOpenSource: 'Código abierto',
       factOpenNumbers: 'Números abiertos',
       factTotals: 'Solo totales',
@@ -2306,9 +2306,9 @@ export const es: Localized<EnMessages> = {
       contribute: 'Contribuir',
       numbersTitle: 'Los números',
       numbersIntro: {
-        one: 'Contados en la propia base de datos de LangX, como mucho una vez por minuto.',
+        one: 'Contados en la propia base de datos de Tarseen, como mucho una vez por minuto.',
         other:
-          'Contados en la propia base de datos de LangX, como mucho una vez cada {count} minutos.',
+          'Contados en la propia base de datos de Tarseen, como mucho una vez cada {count} minutos.',
       },
       totalA11y: '{label}: {amount}. {hint}',
       members: 'Miembros',
@@ -2354,8 +2354,8 @@ export const es: Localized<EnMessages> = {
       active: 'En racha',
       activeBody: 'Miembros cuya racha aún no ha terminado, no solo quienes han venido hoy.',
       activeValue: { one: '{amount} miembro', other: '{amount} miembros' },
-      venusBody: 'La gata de LangX tiene un video corto para los días de tu racha.',
-      venusBodySoon: 'La gata de LangX está preparando videos cortos para los días de tu racha.',
+      venusBody: 'La gata de Tarseen tiene un video corto para los días de tu racha.',
+      venusBodySoon: 'La gata de Tarseen está preparando videos cortos para los días de tu racha.',
       trustTitle: 'Tus datos y tu seguridad',
       auditTitle: 'Las reglas están en el código',
       auditBody:
@@ -2373,17 +2373,17 @@ export const es: Localized<EnMessages> = {
       securityBody:
         'Avísanos en privado, no en una incidencia pública. Te respondemos en una semana.',
       securityLink: 'Política de seguridad',
-      supportTitle: 'Apoya LangX',
-      rateTitle: 'Valora y reseña LangX',
+      supportTitle: 'Apoya Tarseen',
+      rateTitle: 'Valora y reseña Tarseen',
       rateBody: 'Una valoración y unas palabras tuyas ayudan a otros a encontrarnos.',
       rateAction: 'Valorar',
       proTitle: 'Hazte Pro',
-      proBody: 'Pro es lo que paga los servidores y mantiene LangX en marcha.',
+      proBody: 'Pro es lo que paga los servidores y mantiene Tarseen en marcha.',
       proTitleMember: 'Tienes Pro',
-      proBodyMember: 'Gracias. Pro es lo que paga los servidores y mantiene LangX en marcha.',
+      proBodyMember: 'Gracias. Pro es lo que paga los servidores y mantiene Tarseen en marcha.',
       qReal: '¿Son reales los números?',
       aReal:
-        'Sí. Se cuentan en la propia base de datos de LangX con código que cualquiera puede leer, el mismo que responde a esta página. Nadie los escribe a mano y ninguno está redondeado.',
+        'Sí. Se cuentan en la propia base de datos de Tarseen con código que cualquiera puede leer, el mismo que responde a esta página. Nadie los escribe a mano y ninguno está redondeado.',
       qRevenue: '¿Por qué no aparecen los ingresos?',
       aRevenue:
         'Porque un número publicado no se puede retirar. Los ingresos, las suscripciones, la conversión, la retención y de dónde vienen los miembros darían nuestros planes a cualquiera que preguntara, así que nunca están en esta página.',
@@ -2399,14 +2399,14 @@ export const es: Localized<EnMessages> = {
       qMine: '¿Están mis datos en esta página?',
       aMine:
         'Solo dentro de los totales. Eres uno de los miembros y cuentas en cada idioma que indicas, pero la página no tiene nombres, ni perfiles, ni mensajes, y su grupo más pequeño es un idioma entero: nada en ella lleva hasta ti.',
-      qOpen: '¿LangX es de verdad de código abierto?',
+      qOpen: '¿Tarseen es de verdad de código abierto?',
       aOpen:
         'Sí. La app, el servidor y el código de esta página están en un único repositorio público con licencia BSD-3: cualquiera puede leerlo, tener su propia copia y construir sobre él, siempre que conserve el aviso de la licencia.',
       qSafe: 'Si el código es público, ¿es seguro?',
       aSafe:
         'El código público no es el punto débil, porque nada depende de que sea secreto. Cada límite y cada permiso se comprueba en el servidor, así que saber cómo funciona no permite saltárselo, y nunca hay contraseñas ni claves en el código.',
       qE2E: '¿Mis mensajes están cifrados de extremo a extremo?',
-      aE2E: 'No. Los mensajes se guardan en los servidores de LangX de forma que LangX puede leerlos: cuando se denuncia una conversación, los moderadores leen los mensajes que llevaron a ella. Los protege que solo las dos personas de una conversación pueden abrirla —el servidor lo comprueba en cada petición y en cada actualización en directo, y otra vez tras un bloqueo— y que todo lo que va entre la app y el servidor viaja por HTTPS.',
+      aE2E: 'No. Los mensajes se guardan en los servidores de Tarseen de forma que Tarseen puede leerlos: cuando se denuncia una conversación, los moderadores leen los mensajes que llevaron a ella. Los protege que solo las dos personas de una conversación pueden abrirla —el servidor lo comprueba en cada petición y en cada actualización en directo, y otra vez tras un bloqueo— y que todo lo que va entre la app y el servidor viaja por HTTPS.',
       qExport: '¿Puedo exportar o borrar mis datos?',
       aExport: {
         one: 'Sí, las dos cosas, en {settings} › {account}. {exportData} te da un archivo con todo lo que la app guarda sobre ti. {deleteAccount}, una vez confirmado, oculta tu cuenta al momento y la borra del todo pasado {count} día; si vuelves a entrar antes, se cancela. Los mensajes que enviaste se quedan en el chat de la otra persona, sin su texto.',
@@ -2415,10 +2415,10 @@ export const es: Localized<EnMessages> = {
       },
       qContribute: '¿Cómo puedo contribuir?',
       aContribute:
-        'Empieza por «{contribute}», arriba: explica cómo ejecutar LangX en tu propio ordenador y qué necesita un cambio antes de enviarlo. «{issues}» muestra lo que está abierto.',
-      qSupport: '¿Cómo puedo apoyar LangX?',
+        'Empieza por «{contribute}», arriba: explica cómo ejecutar Tarseen en tu propio ordenador y qué necesita un cambio antes de enviarlo. «{issues}» muestra lo que está abierto.',
+      qSupport: '¿Cómo puedo apoyar Tarseen?',
       aSupport:
-        'Lo que más ayuda es hacerse Pro: la suscripción paga los servidores y mantiene LangX en marcha. También puedes patrocinarnos en GitHub, hacerte mecenas o unirte en Discord; los enlaces están arriba.',
+        'Lo que más ayuda es hacerse Pro: la suscripción paga los servidores y mantiene Tarseen en marcha. También puedes patrocinarnos en GitHub, hacerte mecenas o unirte en Discord; los enlaces están arriba.',
       qVulnerability: 'He encontrado una vulnerabilidad. ¿Qué hago?',
       aVulnerability:
         'Gracias. Avísanos en privado por correo, no en una incidencia pública: la dirección está arriba, en «{policy}». Te respondemos en una semana, y si se acepta, se corrige en la siguiente actualización de seguridad.',
@@ -2482,7 +2482,7 @@ export const es: Localized<EnMessages> = {
     rungToGo: { one: 'falta {count}', other: 'faltan {count}' },
     rungProgress: { one: '{done} de {count} día', other: '{done} de {count} días' },
     noStreakTitle: 'Aún no tienes racha',
-    noStreakBody: 'Un día cuenta cuando abres LangX o practicas. Hoy puede ser el primero.',
+    noStreakBody: 'Un día cuenta cuando abres Tarseen o practicas. Hoy puede ser el primero.',
     dayByDay: 'Día a día',
     mapA11y: {
       one: 'Mapa de actividad, el último {count} día',
@@ -2520,7 +2520,7 @@ export const es: Localized<EnMessages> = {
     usernameTitle: 'Cambiar tu nombre de usuario',
     usernameIntro: 'Eres @{handle}. Elige el nombre de usuario que quieres en su lugar.',
     usernameIntroV1:
-      'Cuando entraste en el LangX antiguo, te puso @{handle}. Nunca lo elegiste tú, así que puedes elegirlo ahora.',
+      'Cuando entraste en el Tarseen antiguo, te puso @{handle}. Nunca lo elegiste tú, así que puedes elegirlo ahora.',
     usernameHint: 'Letras, números y guiones bajos. Así te encuentra la gente.',
     usernameEvery: {
       one: 'Puedes cambiarlo una vez al día. Los enlaces y códigos QR con tu nombre anterior siguen funcionando hasta que lo cambies de nuevo.',
@@ -2530,7 +2530,7 @@ export const es: Localized<EnMessages> = {
     usernameSave: 'Cambiar nombre de usuario',
     usernameSaved: 'Ahora eres @{handle}.',
     usernameFailed: 'No se pudo cambiar tu nombre de usuario. Inténtalo de nuevo.',
-    usernameReserved: '@{handle} pertenece a otra cuenta del LangX antiguo.',
+    usernameReserved: '@{handle} pertenece a otra cuenta del Tarseen antiguo.',
     usernameCooldown: 'Eres @{handle}. Podrás cambiarlo de nuevo el {date}.',
     usernameConfirmTitle: '¿Cambiar tu nombre de usuario?',
     usernameConfirmBody: {
@@ -2594,13 +2594,13 @@ export const es: Localized<EnMessages> = {
     appIconSeePro: 'Ver {plan}',
     appIconNotNow: 'Ahora no',
     // The app's name under its icon, as the home screen prints it. Not translated.
-    appIconAppName: 'LangX',
+    appIconAppName: 'Tarseen',
     showWeekChart: 'Mostrar el gráfico de la semana',
     showWeekChartBody: 'Qué días enviaste mensajes y correcciones, en tu perfil.',
     voiceCredits: 'Voces y licencias',
     moderators: 'Moderadores',
     moderatorsBody:
-      'Miembros que ayudan a que LangX sea seguro. El equipo de LangX revisa cada una de sus decisiones.',
+      'Miembros que ayudan a que Tarseen sea seguro. El equipo de Tarseen revisa cada una de sus decisiones.',
     moderatorsEmpty: 'Todavía no hay moderadores.',
     voiceCreditsBody:
       'Los mensajes se leen en voz alta con modelos de voz de código abierto. La mayoría no nos pide nada; los de abajo tienen licencia a condición de que acreditemos a quienes los grabaron.',
@@ -2652,7 +2652,7 @@ export const es: Localized<EnMessages> = {
     showIntro: 'Ver la introducción otra vez',
     showTour: 'Repetir el recorrido',
     showTourBody: 'Recorre la pantalla Descubrir otra vez, paso a paso.',
-    rateApp: 'Valorar LangX',
+    rateApp: 'Valorar Tarseen',
     exportData: 'Exportar mis datos',
     exportDataPreparing: 'Preparando tu archivo…',
     exportDataFailed: 'No se pudieron exportar tus datos',
@@ -2937,8 +2937,8 @@ export const es: Localized<EnMessages> = {
     todayPeople: { one: 'persona', other: 'personas' },
     seeHistory: 'Ver tu historial',
     page: {
-      title: 'LangX Token',
-      tagline: 'Puntos que ganas hablando y enseñando, y que gastas dentro de LangX.',
+      title: 'Tarseen Token',
+      tagline: 'Puntos que ganas hablando y enseñando, y que gastas dentro de Tarseen.',
       factPoints: 'Puntos de la app',
       factBought: 'No se compran',
       factTraded: 'No se intercambian',
@@ -3009,13 +3009,13 @@ export const es: Localized<EnMessages> = {
       notCash: 'No es dinero',
       notCashBody: 'No se pueden vender, convertir en dinero ni enviar a nadie.',
       notCrypto: 'No es una criptomoneda',
-      notCryptoBody: 'No hay cadena ni mercado. Se quedan en LangX.',
+      notCryptoBody: 'No hay cadena ni mercado. Se quedan en Tarseen.',
       notPro: 'No sirve para pagar Pro',
       notProBody: 'Pro es una suscripción. Los tokens no desbloquean ninguna parte.',
       faq: {
         crypto: '¿Es una criptomoneda?',
         cryptoAnswer:
-          'No. Es un punto que ganas y gastas dentro de LangX. No se puede comprar, vender, intercambiar, hacer staking ni retirar, y nunca se podrá.',
+          'No. Es un punto que ganas y gastas dentro de Tarseen. No se puede comprar, vender, intercambiar, hacer staking ni retirar, y nunca se podrá.',
         price: '¿Tiene precio? ¿Puedo comprarlos?',
         priceAnswer:
           'No. No tienen precio y no hay forma de comprar tokens, ni con dinero ni con nada. Los ganas.',
@@ -3033,7 +3033,7 @@ export const es: Localized<EnMessages> = {
         rank: '¿Gastar me hace bajar en la clasificación?',
         rankAnswer:
           'No. Las clasificaciones cuentan lo que ganaste, así que gastar nunca te hace bajar.',
-        before: 'Usé LangX antes. ¿Mis tokens vinieron conmigo?',
+        before: 'Usé Tarseen antes. ¿Mis tokens vinieron conmigo?',
         beforeAnswer:
           'Sí. Tu saldo llega dividido entre {divisor} para encajar en la nueva app, así que menos de {divisor} queda en nada. Además recibes un bono de bienvenida de {bonus}.',
       },
@@ -3048,7 +3048,7 @@ export const es: Localized<EnMessages> = {
     share: 'Compartir el enlace',
     copy: 'Copiar el enlace',
     copied: 'Enlace copiado',
-    shareMessage: 'Practica idiomas conmigo en LangX: {url}',
+    shareMessage: 'Practica idiomas conmigo en Tarseen: {url}',
     howTitle: 'Cómo funciona',
     step1: 'Envía tu enlace a alguien que esté aprendiendo tu idioma.',
     step2: {
@@ -3126,7 +3126,7 @@ export const es: Localized<EnMessages> = {
     bounty: 'Recompensa por error',
     reportReward: 'Recompensa por denuncia',
     moderatorReward: 'Recompensa de moderación',
-    adminGift: 'Regalo de LangX',
+    adminGift: 'Regalo de Tarseen',
     proMonthly: 'Regalo mensual de Pro',
     echo: 'Sesión de Echo',
   },
@@ -3146,7 +3146,7 @@ export const es: Localized<EnMessages> = {
     taglineQalam: 'La tinta y las herramientas de escribir, de un cálamo a un sello de lacre.',
     taglineTable: 'Doce platos que le describirías a alguien de otro lugar.',
     taglineVenus:
-      'La gata de LangX, gratis para todos: sesenta stickers para hola, gracias, risas y buenas noches.',
+      'La gata de Tarseen, gratis para todos: sesenta stickers para hola, gracias, risas y buenas noches.',
     count: {
       one: '{count} sticker',
       other: '{count} stickers',
@@ -3633,7 +3633,7 @@ export const es: Localized<EnMessages> = {
         one: 'Sé miembro durante {formatted} día',
         other: 'Sé miembro durante {formatted} días',
       },
-      origin: 'Haber estado en LangX v1',
+      origin: 'Haber estado en Tarseen v1',
       languages: {
         one: 'Practica {formatted} idioma',
         other: 'Practica {formatted} idiomas',
@@ -3666,7 +3666,7 @@ export const es: Localized<EnMessages> = {
       messages: 'Cuenta cada mensaje que envías.',
       tokens: 'Cuenta todo lo que has ganado. Gastar nunca te quita nada.',
       veteran: 'Se cuenta desde el día en que te uniste.',
-      origin: 'Para quienes estuvieron en LangX v1.',
+      origin: 'Para quienes estuvieron en Tarseen v1.',
       languages:
         'Cuentan los idiomas que practicas en Echo o en los que escribes publicaciones, además de tus idiomas nativos.',
       calls: 'Una llamada cuenta cuando dura 5 minutos o más, la haya hecho quien la haya hecho.',
@@ -3700,7 +3700,7 @@ export const es: Localized<EnMessages> = {
       },
       origin: {
         title: 'Early Adopter',
-        body: 'Estuviste en LangX v1.',
+        body: 'Estuviste en Tarseen v1.',
       },
       languages: {
         title: 'Idiomas',
@@ -3792,9 +3792,9 @@ export const es: Localized<EnMessages> = {
 
   shared: {
     missingTitle: 'Aquí no hay nada',
-    missingBody: 'Ningún perfil de LangX responde a @{handle}.',
-    ctaBody: '{name} practica idiomas en LangX. Únete para saludar.',
-    ctaLabel: 'Abrir LangX',
+    missingBody: 'Ningún perfil de Tarseen responde a @{handle}.',
+    ctaBody: '{name} practica idiomas en Tarseen. Únete para saludar.',
+    ctaLabel: 'Abrir Tarseen',
     inviteBody: {
       one: '{name} te invitó. Regístrate y ten una conversación de verdad con alguien: empiezas con {total} token; {name} gana {activation}, hasta {max} si algún día pasas a un plan de pago. Unirse es gratis.',
       other:
@@ -3811,11 +3811,11 @@ export const es: Localized<EnMessages> = {
 
   share: {
     cardTitle: 'Compartir como imagen',
-    cardStreakCaption: { one: 'día de racha en LangX', other: 'días de racha en LangX' },
-    cardBadgeCaption: 'insignia lograda en LangX',
+    cardStreakCaption: { one: 'día de racha en Tarseen', other: 'días de racha en Tarseen' },
+    cardBadgeCaption: 'insignia lograda en Tarseen',
     cardProfileHeadline: 'Practica idiomas conmigo',
     cardInviteHeadline: 'Aprende un idioma conmigo',
-    cardProfileCaption: 'Encuéntrame en LangX',
+    cardProfileCaption: 'Encuéntrame en Tarseen',
     cardBody: 'Elige a dónde va — la tarjeta se dibuja a medida.',
     shapeStory: 'Historia de Instagram / TikTok',
     shapeSquare: 'Publicación de Instagram',
@@ -3827,21 +3827,21 @@ export const es: Localized<EnMessages> = {
     copiedText: 'Texto copiado',
     profile: 'Compartir perfil',
     sendInChat: 'Enviar en un chat',
-    profileMessage: 'Conoce a {name} en LangX: {url}',
-    postMessage: '“{excerpt}” — práctica de {language} en LangX: {url}',
+    profileMessage: 'Conoce a {name} en Tarseen: {url}',
+    postMessage: '“{excerpt}” — práctica de {language} en Tarseen: {url}',
     streak: 'Compartir mi racha',
     streakMessage: {
-      one: '🔥 Racha de {count} día en LangX. Practica conmigo: {url}',
-      other: '🔥 Racha de {count} días en LangX. Practica conmigo: {url}',
+      one: '🔥 Racha de {count} día en Tarseen. Practica conmigo: {url}',
+      other: '🔥 Racha de {count} días en Tarseen. Practica conmigo: {url}',
     },
     leaderboardMessage: {
-      week: 'Soy el n.º {rank} en LangX esta semana. Practica conmigo: {url}',
-      month: 'Soy el n.º {rank} en LangX este mes. Practica conmigo: {url}',
-      year: 'Soy el n.º {rank} en LangX este año. Practica conmigo: {url}',
-      all: 'Soy el n.º {rank} en LangX de todos los tiempos. Practica conmigo: {url}',
+      week: 'Soy el n.º {rank} en Tarseen esta semana. Practica conmigo: {url}',
+      month: 'Soy el n.º {rank} en Tarseen este mes. Practica conmigo: {url}',
+      year: 'Soy el n.º {rank} en Tarseen este año. Practica conmigo: {url}',
+      all: 'Soy el n.º {rank} en Tarseen de todos los tiempos. Practica conmigo: {url}',
     },
-    badgeMessage: 'Gané la insignia “{label}” en LangX. Practica conmigo: {url}',
-    postMessageNoText: 'Un momento en {language} en LangX: {url}',
+    badgeMessage: 'Gané la insignia “{label}” en Tarseen. Practica conmigo: {url}',
+    postMessageNoText: 'Un momento en {language} en Tarseen: {url}',
   },
 
   linkDevice: {
@@ -3871,12 +3871,12 @@ export const es: Localized<EnMessages> = {
     title: 'Escanear un código',
     body: 'Apunta la cámara al código de acceso de tu ordenador o al código de perfil de un amigo.',
     permissionTitle: 'Se necesita la cámara',
-    permissionBody: 'LangX necesita la cámara para leer un código. No se graba nada.',
+    permissionBody: 'Tarseen necesita la cámara para leer un código. No se graba nada.',
     allow: 'Permitir la cámara',
     openSettings: 'Abrir ajustes',
-    unknown: 'Eso no es un código de LangX.',
+    unknown: 'Eso no es un código de Tarseen.',
     webOnly:
-      'Para escanear hace falta la cámara del teléfono. Abre LangX en el teléfono y toca «Escanear un código» en Ajustes.',
+      'Para escanear hace falta la cámara del teléfono. Abre Tarseen en el teléfono y toca «Escanear un código» en Ajustes.',
     typeInstead: 'Escribir el código',
   },
 
@@ -3969,10 +3969,10 @@ export const es: Localized<EnMessages> = {
       one: 'Las llamadas se desbloquean cuando la otra persona te envíe un mensaje más.',
       other: 'Las llamadas se desbloquean cuando la otra persona te envíe {count} mensajes más.',
     },
-    micNeeded: 'LangX necesita tu micrófono para las llamadas. Permítelo y vuelve a intentarlo.',
+    micNeeded: 'Tarseen necesita tu micrófono para las llamadas. Permítelo y vuelve a intentarlo.',
     cameraNeeded:
-      'LangX necesita tu cámara para las videollamadas. Permítela o responde sin cámara.',
-    cameraBlocked: 'LangX no puede usar tu cámara. Permítela y vuelve a intentarlo.',
+      'Tarseen necesita tu cámara para las videollamadas. Permítela o responde sin cámara.',
+    cameraBlocked: 'Tarseen no puede usar tu cámara. Permítela y vuelve a intentarlo.',
     callNow: 'Llamar ahora',
     callBack: 'Devolver la llamada',
     callAgain: 'Volver a llamar',
@@ -4198,7 +4198,7 @@ export const es: Localized<EnMessages> = {
     subscribe: 'Suscribirme',
     startFreeTrial: 'Empezar la prueba gratis',
     eula: 'Términos de uso (EULA)',
-    planMark: 'LangX {plan}',
+    planMark: 'Tarseen {plan}',
     heroChats: 'Conoce a tantas personas que hablan {language} como quieras',
     heroChatsAny: 'Empieza tantos chats nuevos como quieras',
     heroViewers: 'Mira quién ha visto tu perfil',
@@ -4291,7 +4291,7 @@ export const es: Localized<EnMessages> = {
   giftCode: {
     link: '¿Tienes un código de regalo?',
     title: 'Canjear un código de regalo',
-    body: 'Un código de regalo te da meses de LangX Pro. Escríbelo tal como lo recibiste; da igual si usas mayúsculas o minúsculas.',
+    body: 'Un código de regalo te da meses de Tarseen Pro. Escríbelo tal como lo recibiste; da igual si usas mayúsculas o minúsculas.',
     label: 'Código de regalo',
     redeem: 'Canjear',
     close: 'Cerrar',
@@ -4325,7 +4325,7 @@ export const es: Localized<EnMessages> = {
     showsStreak: 'Racha',
     unread: 'No leídos',
     nothingUnread: 'Nada sin leer',
-    openOnPhone: 'Abre LangX en tu teléfono',
+    openOnPhone: 'Abre Tarseen en tu teléfono',
     phoneNotReachable: 'Teléfono no disponible',
     reply: 'Responder',
     sending: 'Enviando…',
@@ -4375,7 +4375,7 @@ export const es: Localized<EnMessages> = {
   },
   recap: {
     meTitle: 'Tu resumen de {month}',
-    meBody: 'Tu mes en LangX, listo para compartir.',
+    meBody: 'Tu mes en Tarseen, listo para compartir.',
     messages: {
       one: '{count} mensaje',
       other: '{count} mensajes',
@@ -4386,15 +4386,15 @@ export const es: Localized<EnMessages> = {
     },
     quiet: 'Un mes tranquilo. El siguiente ya ha empezado.',
     share: 'Compartir mi mes',
-    cardCaption: 'mi mes en LangX',
-    shareMessage: 'Mi {month} en LangX: {messages}, {reviews}. Practica conmigo: {url}',
+    cardCaption: 'mi mes en Tarseen',
+    shareMessage: 'Mi {month} en Tarseen: {messages}, {reviews}. Practica conmigo: {url}',
     failed: 'No se pudo cargar el resumen.',
     year: {
       meTitle: 'Tu resumen de {year}',
-      meBody: 'Tu año en LangX, listo para compartir.',
+      meBody: 'Tu año en Tarseen, listo para compartir.',
       quiet: 'Un año tranquilo. El siguiente empieza con un mensaje.',
       share: 'Compartir mi año',
-      cardCaption: 'mi año en LangX',
+      cardCaption: 'mi año en Tarseen',
       introKicker: 'Tu año',
       introLine: 'Un año de dos idiomas. Aquí está el tuyo.',
       activeDaysLine: {
@@ -4523,7 +4523,7 @@ export const es: Localized<EnMessages> = {
     reportA11y: 'Reportar esta respuesta',
     reportTitle: '¿Reportar esta respuesta?',
     reportBody:
-      'El equipo de LangX verá esta respuesta, que puede citar las palabras sobre las que trataba, y qué ayuda de Copilot la escribió. No se envía nada a la otra persona.',
+      'El equipo de Tarseen verá esta respuesta, que puede citar las palabras sobre las que trataba, y qué ayuda de Copilot la escribió. No se envía nada a la otra persona.',
     reportIncludeQuestion: 'Enviar también lo que escribiste',
     reportChatNotSent: 'No se envía nada más de tu chat con ella.',
     reportSend: 'Enviar reporte',
@@ -4608,7 +4608,7 @@ export const es: Localized<EnMessages> = {
         '{settings} → {privacy} → {copilot}. No se enviará nada más tuyo al proveedor de IA.',
       trustReport: 'Puedes reportar una respuesta',
       trustReportBody:
-        'Toca «{report}» en cualquier respuesta. La ve el equipo de LangX; tu compañero, no.',
+        'Toca «{report}» en cualquier respuesta. La ve el equipo de Tarseen; tu compañero, no.',
       accountTitle: 'La cuenta de Copilot',
       accountSoon: 'Próximamente',
       accountClosed:
@@ -4646,13 +4646,13 @@ export const es: Localized<EnMessages> = {
   venus: {
     page: {
       title: 'Venus',
-      tagline: 'La gata de LangX. Sus stickers son gratis para todos.',
+      tagline: 'La gata de Tarseen. Sus stickers son gratis para todos.',
       factVideos: 'Videos de racha',
       factVideosSoon: 'Videos muy pronto',
       factFree: 'Gratis',
       watchIntro: 'Ver la presentación',
       whoTitle: 'Quién es',
-      whoBody: 'Venus es la gata y la mascota de LangX. Sus stickers cuentan el resto.',
+      whoBody: 'Venus es la gata y la mascota de Tarseen. Sus stickers cuentan el resto.',
       doesTitle: 'Qué hace',
       videosTitle: 'Un video para tu día',
       videosBody:
@@ -4678,13 +4678,13 @@ export const es: Localized<EnMessages> = {
       },
       linkTitle: 'Más sobre Venus en langx.io',
       qWho: '¿Quién es Venus?',
-      aWho: 'La gata y la mascota de LangX. Su paquete de stickers viene con cada cuenta, así que está en tu teclado de stickers desde el principio.',
+      aWho: 'La gata y la mascota de Tarseen. Su paquete de stickers viene con cada cuenta, así que está en tu teclado de stickers desde el principio.',
       qWhenSoon: '¿Cuándo llegan los videos?',
       aWhenSoon:
         'Todavía no han salido. Cuando salgan, los encontrarás aquí y en tu página de racha.',
       qWhen: '¿Cuándo llega un video nuevo?',
       aWhen:
-        'En cuanto tu día cuenta. Un día cuenta cuando abres LangX o practicas. El video se abre solo la primera vez y se queda en tu página de racha el resto del día. Una racha muy larga puede pasar del último día para el que tiene video.',
+        'En cuanto tu día cuenta. Un día cuenta cuando abres Tarseen o practicas. El video se abre solo la primera vez y se queda en tu página de racha el resto del día. Una racha muy larga puede pasar del último día para el que tiene video.',
       qMissed: '¿Puedo ver los días que me perdí?',
       aMissed:
         'Cualquier día hasta tu racha más larga, desde esta página. Los días que aún no alcanzaste siguen bloqueados hasta que llegues.',
@@ -4695,7 +4695,7 @@ export const es: Localized<EnMessages> = {
       aShare:
         'Sí. Cuando termina un video, súbelo a tu historia, envíaselo a un amigo o guárdalo. En un navegador que no puede compartir archivos, se descarga.',
       qLanguage: '¿Los videos están en mi idioma?',
-      aLanguage: 'Sí. Se reproducen en el idioma en que tienes LangX.',
+      aLanguage: 'Sí. Se reproducen en el idioma en que tienes Tarseen.',
       qFree: '¿Sus stickers son gratis?',
       aFree: {
         one: 'Sí. Su {count} sticker viene con cada cuenta desde el principio.',
@@ -4703,21 +4703,21 @@ export const es: Localized<EnMessages> = {
       },
       qOtherApps: '¿Puedo usar sus stickers en otras apps?',
       aOtherAppsBoth:
-        'Los botones de arriba añaden sus stickers a WhatsApp y a Telegram. En LangX, todos funcionan en todos los chats.',
+        'Los botones de arriba añaden sus stickers a WhatsApp y a Telegram. En Tarseen, todos funcionan en todos los chats.',
       aOtherAppsWhatsApp:
-        'Si tienes WhatsApp en el teléfono, el botón de arriba le añade sus stickers. En LangX, todos funcionan en todos los chats.',
+        'Si tienes WhatsApp en el teléfono, el botón de arriba le añade sus stickers. En Tarseen, todos funcionan en todos los chats.',
       aOtherAppsWhatsAppPhone:
-        'En un teléfono con WhatsApp, esta página de la app de LangX tiene un botón que añade sus stickers a WhatsApp. En LangX, todos funcionan en todos los chats.',
+        'En un teléfono con WhatsApp, esta página de la app de Tarseen tiene un botón que añade sus stickers a WhatsApp. En Tarseen, todos funcionan en todos los chats.',
       aOtherAppsTelegram:
-        'El botón de arriba añade sus stickers a Telegram. En LangX, todos funcionan en todos los chats.',
+        'El botón de arriba añade sus stickers a Telegram. En Tarseen, todos funcionan en todos los chats.',
       aOtherAppsTelegramWhatsAppPhone:
-        'El botón de arriba añade sus stickers a Telegram. En un teléfono con WhatsApp, esta página de la app de LangX también tiene uno para WhatsApp. En LangX, todos funcionan en todos los chats.',
-      aOtherAppsChats: 'Desde la app, todavía no. En LangX, todos funcionan en todos los chats.',
+        'El botón de arriba añade sus stickers a Telegram. En un teléfono con WhatsApp, esta página de la app de Tarseen también tiene uno para WhatsApp. En Tarseen, todos funcionan en todos los chats.',
+      aOtherAppsChats: 'Desde la app, todavía no. En Tarseen, todos funcionan en todos los chats.',
     },
     strip: {
       title: 'Los videos de Venus',
       seeAll: 'Ver todo',
-      linkBody: 'La gata de LangX y lo que hace por tu racha',
+      linkBody: 'La gata de Tarseen y lo que hace por tu racha',
       today: 'Hoy',
       day: 'Día {day}',
       todayNew: 'Video de hoy, día {day}, sin ver',

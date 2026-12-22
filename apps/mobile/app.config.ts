@@ -54,7 +54,7 @@ const EAS_PROJECT_ID = 'c331c0a6-b2fc-4664-a9a3-c04d1fb2c115'
  * handed this one sentence.
  */
 const PHOTOS_PERMISSION =
-  'LangX uses your photo library so you can share photos and videos in chat.'
+  'Tarseen uses your photo library so you can share photos and videos in chat.'
 
 /**
  * The Maps SDK key the location bubble's map needs on Android (iOS draws with
@@ -96,8 +96,8 @@ function layeredIcon(name: string, file: string, ground: string) {
 }
 
 const config: ExpoConfig = {
-  name: 'LangX',
-  slug: 'langx',
+  name: 'Tarseen',
+  slug: 'tarseen',
   // The project lives in the `langx` org. Without this, a personal token —
   // EXPO_TOKEN in .env, what the CLI uses non-interactively — is refused as
   // "owner does not match the logged in user" even though it is an org owner.
@@ -418,7 +418,7 @@ const config: ExpoConfig = {
         widgets: [
           {
             name: 'LangXStreak',
-            label: 'LangX',
+            label: 'Tarseen',
             minWidth: '110dp',
             minHeight: '110dp',
             targetCellWidth: 2,
@@ -437,7 +437,7 @@ const config: ExpoConfig = {
           },
           {
             name: 'LangXSummary',
-            label: 'LangX',
+            label: 'Tarseen',
             minWidth: '250dp',
             minHeight: '110dp',
             targetCellWidth: 4,
@@ -452,7 +452,7 @@ const config: ExpoConfig = {
            */
           {
             name: 'LangXActivity',
-            label: 'LangX',
+            label: 'Tarseen',
             minWidth: '250dp',
             minHeight: '160dp',
             targetCellWidth: 4,
@@ -596,7 +596,7 @@ const config: ExpoConfig = {
       'expo-camera',
       {
         cameraPermission:
-          'LangX uses your camera for video calls, to take photos and videos to send, and to scan a sign-in or profile code.',
+          'Tarseen uses your camera for video calls, to take photos and videos to send, and to scan a sign-in or profile code.',
         recordAudioAndroid: false,
       },
     ],
@@ -625,7 +625,7 @@ const config: ExpoConfig = {
       'expo-audio',
       {
         microphonePermission:
-          'LangX uses the microphone for calls, voice messages and videos with sound.',
+          'Tarseen uses the microphone for calls, voice messages and videos with sound.',
         enableBackgroundPlayback: false,
       },
     ],
@@ -644,7 +644,7 @@ const config: ExpoConfig = {
          * explicitly `false`.
          */
         cameraPermission:
-          'LangX uses your camera for video calls, to take photos and videos to send, and to scan a sign-in or profile code.',
+          'Tarseen uses your camera for video calls, to take photos and videos to send, and to scan a sign-in or profile code.',
       },
     ],
     /*
@@ -664,7 +664,7 @@ const config: ExpoConfig = {
       'expo-media-library',
       {
         photosPermission: PHOTOS_PERMISSION,
-        savePhotosPermission: 'LangX saves the photos and videos you choose to your library.',
+        savePhotosPermission: 'Tarseen saves the photos and videos you choose to your library.',
         isAccessMediaLocationEnabled: false,
         granularPermissions: [],
       },
@@ -684,9 +684,9 @@ const config: ExpoConfig = {
         // devices, so both say the same thing.
         writeOnlyAccess: true,
         writeOnlyCalendarPermission:
-          'LangX adds a language exchange session to your calendar once you and your partner have both agreed on a time.',
+          'Tarseen adds a language exchange session to your calendar once you and your partner have both agreed on a time.',
         calendarPermission:
-          'LangX adds a language exchange session to your calendar once you and your partner have both agreed on a time.',
+          'Tarseen adds a language exchange session to your calendar once you and your partner have both agreed on a time.',
       },
     ],
     // Requested from the four places a person can ask for it — the Settings
@@ -706,7 +706,7 @@ const config: ExpoConfig = {
       'expo-location',
       {
         locationWhenInUsePermission:
-          'LangX uses your location so you can find language partners near you. It is rounded to about a kilometre before it is saved, so your exact position is never stored and nobody is shown more than a rough distance.',
+          'Tarseen uses your location so you can find language partners near you. It is rounded to about a kilometre before it is saved, so your exact position is never stored and nobody is shown more than a rough distance.',
         isAndroidBackgroundLocationEnabled: false,
         isIosBackgroundLocationEnabled: false,
       },

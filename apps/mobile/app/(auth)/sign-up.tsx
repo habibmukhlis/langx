@@ -7,7 +7,7 @@ import { signUpReferrerFields } from '../../src/lib/inviteLink'
 import { FLAG_KEYS, readFlag } from '../../src/lib/localFlags'
 import { useGuestBrowse } from '../../src/hooks/useGuestBrowse'
 import { shouldGateGuest } from '../../src/lib/guestGate'
-import { authClient } from '../../src/lib/auth-client'
+import { isValidUsername, normalizeUsername, signUpWithUsername } from '../../src/lib/supabase'
 import { useIsOnline } from '../../src/hooks/useIsOnline'
 import { useCaptcha } from '../../src/hooks/useCaptcha'
 import { authErrorKey } from '../../src/lib/errors'
@@ -37,8 +37,7 @@ export default function SignUp() {
   // said "Sign in failed" to somebody whose request never left the phone.
   const online = useIsOnline()
   const [accepted, setAccepted] = useState(false)
-  const { data: session } = authClient.useSession()
-  const fromGuest = shouldGateGuest(session?.user)
+  const fromGuest = false
   const captcha = useCaptcha()
 
   async function onSubmit() {
@@ -57,31 +56,29 @@ export default function SignUp() {
      * write — and the languages travel in the device draft, which is why the
      * next screen is `about-you` rather than `languages`.
      */
-    if (fromGuest) await authClient.signOut()
-    const { error: signUpError } = await authClient.signUp.email({
-      // v3 asks for no name at sign-up; Better Auth still wants one, so it is
-      // guessed from the address and offered back on the about-you step.
-      name: nameFromEmail(email),
-      email,
-      password,
-      // The invite rides along to the account as well as staying on the
-      // device, because the verification link is often opened in a mail app's
-      // own browser, where onboarding cannot see this device's flag.
-      ...signUpReferrerFields(await readFlag(FLAG_KEYS.pendingReferrer)),
-      // No `callbackURL`: the API builds the mailed link itself, as
-      // `app/verify-email.tsx` explains, so anything passed here is ignored.
-      fetchOptions: captcha.fetchOptions,
-    })
-    if (signUpError) {
-      // The token was spent on this attempt whatever the answer was.
+    const trimmed = email.trim()
+    const isEmailInput = trimmed.includes('@')
+    const rawCandidate = isEmailInput ? nameFromEmail(trimmed) : trimmed
+    const username = normalizeUsername(rawCandidate).replace(/[^a-z0-9_]/g, '')
+    if (!isValidUsername(username)) {
       captcha.reset()
       setLoading(false)
-      setError(t(authErrorKey(signUpError) ?? (online ? 'errors.signUpFailed' : 'common.offline')))
+      setError('Enter a valid username (3-30 lowercase letters, numbers, or underscores).')
       return
     }
-    // Still loading on the way out, on purpose: resetting it in the same tick
-    // as the `replace` is a white page on Android (`leavingScreenState.test.ts`).
-    router.replace({ pathname: '/(auth)/check-email', params: { email } })
+    const { error: signUpError } = await signUpWithUsername({
+      username,
+      password,
+      backupEmail: isEmailInput ? trimmed : undefined,
+    })
+    if (signUpError) {
+      captcha.reset()
+      setLoading(false)
+      setError(signUpError.message || t(authErrorKey(signUpError) ?? (online ? 'errors.signUpFailed' : 'common.offline')))
+      return
+    }
+    setLoading(false)
+    router.replace('/')
   }
 
   /**

@@ -8,14 +8,14 @@ describe('scanTarget', () => {
   })
 
   it('upper-cases a code, as the approve screen would', () => {
-    expect(scanTarget('langx://link-device?user_code=ab234')).toEqual({
+    expect(scanTarget('tarseen://link-device?user_code=ab234')).toEqual({
       kind: 'device',
       code: 'AB234',
     })
   })
 
   it('reads the v1 scheme too', () => {
-    expect(scanTarget('tech.newchapter.languagexchange://link-device?user_code=AB234')).toEqual({
+    expect(scanTarget('com.alhaq.tarseen://link-device?user_code=AB234')).toEqual({
       kind: 'device',
       code: 'AB234',
     })
@@ -27,8 +27,8 @@ describe('scanTarget', () => {
   })
 
   it('is not fooled by a route that looks like a handle, or by another host', () => {
-    expect(scanTarget('https://app.langx.io/magic-link?token=x')).toBeNull()
-    expect(scanTarget('https://app.langx.io/discover')).toBeNull()
+    expect(scanTarget('https://tarseen.alhaq.uk/magic-link?token=x')).toBeNull()
+    expect(scanTarget('https://tarseen.alhaq.uk/discover')).toBeNull()
     expect(scanTarget('https://evil.example/deniz?invite=1')).toBeNull()
   })
 
@@ -38,8 +38,8 @@ describe('scanTarget', () => {
       '',
       '   ',
       'WIFI:S:home;;',
-      'langx://link-device?user_code=%E0%A4%A',
-      'https://app.langx.io/',
+      'tarseen://link-device?user_code=%E0%A4%A',
+      'https://tarseen.alhaq.uk/',
     ]) {
       expect(() => scanTarget(raw)).not.toThrow()
       expect(scanTarget(raw)).toBeNull()

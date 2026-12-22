@@ -65,8 +65,8 @@ export function WelcomeV3({
             contentFit="contain"
             accessibilityIgnoresInvertColors
           />
-          {/* The wordmark is the brand, not copy: it reads "LangX" in all eight locales. */}
-          <Text style={[styles.wordmark, !black && styles.fallback]}>LangX</Text>
+          {/* The wordmark is the brand, not copy: it reads "Tarseen" in all locales. */}
+          <Text style={[styles.wordmark, !black && styles.fallback]}>Tarseen</Text>
         </View>
 
         <View style={styles.copy}>

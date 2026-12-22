@@ -12,11 +12,11 @@ describe('internalTarget', () => {
   })
 
   it('reads a profile from the web address bar, and one typed in capitals', () => {
-    expect(internalTarget('https://app.langx.io/profile/deniz?from=%2F')).toEqual({
+    expect(internalTarget('https://tarseen.alhaq.uk/profile/deniz?from=%2F')).toEqual({
       kind: 'profile',
       handle: 'deniz',
     })
-    expect(internalTarget('https://App.LangX.io/Deniz')).toEqual({
+    expect(internalTarget('https://Tarseen.Alhaq.UK/Deniz')).toEqual({
       kind: 'profile',
       handle: 'deniz',
     })
@@ -24,10 +24,10 @@ describe('internalTarget', () => {
 
   it('treats a trailing slash, a query and a fragment as the same page', () => {
     for (const href of [
-      'https://app.langx.io/deniz/',
-      'https://app.langx.io/deniz?utm=x',
-      'https://app.langx.io/deniz#top',
-      'http://app.langx.io/deniz',
+      'https://tarseen.alhaq.uk/deniz/',
+      'https://tarseen.alhaq.uk/deniz?utm=x',
+      'https://tarseen.alhaq.uk/deniz#top',
+      'http://tarseen.alhaq.uk/deniz',
     ]) {
       expect(internalTarget(href)).toEqual({ kind: 'profile', handle: 'deniz' })
     }
@@ -35,7 +35,7 @@ describe('internalTarget', () => {
 
   it('does not take a screen for a person', () => {
     for (const route of ['chats', 'discover', 'settings', 'post', 'profile']) {
-      expect(internalTarget(`https://app.langx.io/${route}`)).toBeNull()
+      expect(internalTarget(`https://tarseen.alhaq.uk/${route}`)).toBeNull()
     }
   })
 
@@ -45,12 +45,12 @@ describe('internalTarget', () => {
 
   it('opens nothing it cannot name', () => {
     for (const href of [
-      'https://app.langx.io/',
-      'https://app.langx.io',
-      'https://app.langx.io/deniz/photos',
-      'https://app.langx.io/post/not-an-id',
-      'https://app.langx.io/magic-link?token=x',
-      'https://app.langx.io//deniz',
+      'https://tarseen.alhaq.uk/',
+      'https://tarseen.alhaq.uk',
+      'https://tarseen.alhaq.uk/deniz/photos',
+      'https://tarseen.alhaq.uk/post/not-an-id',
+      'https://tarseen.alhaq.uk/magic-link?token=x',
+      'https://tarseen.alhaq.uk//deniz',
     ]) {
       expect(internalTarget(href)).toBeNull()
     }
@@ -58,10 +58,10 @@ describe('internalTarget', () => {
 
   it('does not trust another host that only starts like ours', () => {
     for (const href of [
-      'https://app.langx.io.evil.example/deniz',
-      'https://app.langx.io@evil.example/deniz',
+      'https://tarseen.alhaq.uk.evil.example/deniz',
+      'https://tarseen.alhaq.uk@evil.example/deniz',
       'https://evil.example/deniz',
-      'https://langx.io/deniz',
+      'https://alhaq.uk/deniz',
     ]) {
       expect(internalTarget(href)).toBeNull()
     }

@@ -6,7 +6,7 @@ import { catalogs } from './catalogs'
  * Turkish "token" anywhere but in the product's name, LangX Token, and in a
  * placeholder such as `{tokens}`.
  */
-const TR_TOKEN = /(?<![\p{L}{])(?<!LangX )token/iu
+const TR_TOKEN = /(?<![\p{L}{])(?<!Tarseen )token/iu
 
 /**
  * What the token and the daily pool are called, on every line of the app —
@@ -32,7 +32,7 @@ const TR_TOKEN = /(?<![\p{L}{])(?<!LangX )token/iu
  * Letter lookarounds rather than `\b`, which treats "ã" as a word boundary.
  */
 /** "token" anywhere but in the product's name and a `{tokens}` placeholder. */
-const FR_TOKEN = /(?<![\p{L}{])(?<!LangX )tokens?(?![\p{L}}])/iu
+const FR_TOKEN = /(?<![\p{L}{])(?<!Tarseen )tokens?(?![\p{L}}])/iu
 
 const NEVER: Partial<Record<Locale, { pattern: RegExp; old: string }[]>> = {
   es: [
@@ -77,16 +77,16 @@ describe.each(Object.entries(NEVER))('the %s catalogue', (locale, rules) => {
   })
 })
 
-it('lets LangX Token through in Turkish, the name the token page carries', () => {
-  expect(TR_TOKEN.test('LangX Token')).toBe(false)
-  expect((catalogs.tr.tokens as Catalog).page).toMatchObject({ title: 'LangX Token' })
+it('lets Tarseen Token through in Turkish, the name the token page carries', () => {
+  expect(TR_TOKEN.test('Tarseen Token')).toBe(false)
+  expect((catalogs.tr.tokens as Catalog).page).toMatchObject({ title: 'Tarseen Token' })
 })
 
 describe('the French token', () => {
   it('keeps its product name', () => {
-    expect(FR_TOKEN.test('LangX Token')).toBe(false)
+    expect(FR_TOKEN.test('Tarseen Token')).toBe(false)
     const title = leaves(catalogs.fr).find(([key]) => key === 'tokens.page.title')?.[1]
-    expect(title).toBe('LangX Token')
+    expect(title).toBe('Tarseen Token')
   })
 })
 

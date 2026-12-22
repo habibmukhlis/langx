@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { authClient } from '../../src/lib/auth-client'
+import { isValidUsername, signInWithUsername } from '../../src/lib/supabase'
 import { useIsOnline } from '../../src/hooks/useIsOnline'
 import { useCaptcha } from '../../src/hooks/useCaptcha'
 import { signInFailureKey } from '../../src/lib/errors'
@@ -34,13 +34,17 @@ export default function SignIn() {
       // Narrated if it drags: a returning v1 account is restored inside this
       // request, so for those people it is genuinely slow (see
       // `lib/signInProgress.ts`).
+      if (!isValidUsername(email)) {
+        captcha.reset()
+        setError('Enter a valid username (3-30 lowercase letters, numbers, or underscores).')
+        return
+      }
       const { error: signInError } = await withSignInProgress(() =>
-        authClient.signIn.email({ email, password, fetchOptions: captcha.fetchOptions }),
+        signInWithUsername(email, password),
       )
       if (signInError) {
-        // A token is single-use: the next attempt needs a new one.
         captcha.reset()
-        setError(t(signInFailureKey(signInError, online)))
+        setError(signInError.message || t(signInFailureKey(signInError, online)))
         return
       }
       /*

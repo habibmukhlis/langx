@@ -41,6 +41,7 @@ import { ToastHost } from '../src/components/ToastHost'
 import { TourHost } from '../src/components/TourHost'
 import { WebTitle } from '../src/components/WebTitle'
 import { authClient } from '../src/lib/auth-client'
+import { useSupabaseSession } from '../src/hooks/useSupabaseSession'
 import { useGuestSessionReset } from '../src/hooks/useGuestSessionReset'
 import { usePendingInvite } from '../src/hooks/usePendingInvite'
 import { useCompanionOpenTracking } from '../src/hooks/useCompanionOpenTracking'
@@ -222,6 +223,8 @@ function RootShell() {
   const { colors, scheme, v3 } = useTheme()
   const t = useT()
   const { data: session, isPending, refetch } = authClient.useSession()
+  const { session: supabaseSession, isPending: supabasePending } = useSupabaseSession()
+  const hasSession = !!session || !!supabaseSession
   const [queryClient] = useState(createQueryClient)
 
   /*
@@ -536,7 +539,7 @@ function RootShell() {
                   the 403 was met.
                 */}
                   <Stack.Screen name="suspended" options={{ gestureEnabled: false }} />
-                  <Stack.Protected guard={!!session}>
+                  <Stack.Protected guard={hasSession}>
                     <Stack.Screen name="(onboarding)" options={{ gestureEnabled: false }} />
                     <Stack.Screen name="(app)" options={{ gestureEnabled: false }} />
                   </Stack.Protected>
@@ -547,7 +550,7 @@ function RootShell() {
                   guest, which is exactly the state they are in: browsing inside
                   `(app)`, one tap away from `(auth)`.
                 */}
-                  <Stack.Protected guard={!session || isGuest}>
+                  <Stack.Protected guard={!hasSession || isGuest}>
                     <Stack.Screen name="(auth)" options={{ gestureEnabled: false }} />
                   </Stack.Protected>
                 </Stack>

@@ -90,14 +90,14 @@ describe('counts that vary with user data inflect', () => {
     // The card draws the streak as a bare number with this line under it; a
     // plain string read "1 дней подряд" and "1 Tage" on every short streak.
     const ru = createTranslate('ru')
-    expect(ru('share.cardStreakCaption', { count: 1 })).toBe('день подряд в LangX')
-    expect(ru('share.cardStreakCaption', { count: 3 })).toBe('дня подряд в LangX')
-    expect(ru('share.cardStreakCaption', { count: 12 })).toBe('дней подряд в LangX')
+    expect(ru('share.cardStreakCaption', { count: 1 })).toBe('день подряд в Tarseen')
+    expect(ru('share.cardStreakCaption', { count: 3 })).toBe('дня подряд в Tarseen')
+    expect(ru('share.cardStreakCaption', { count: 12 })).toBe('дней подряд в Tarseen')
     const de = createTranslate('de')
-    expect(de('share.cardStreakCaption', { count: 1 })).toBe('Tag in Folge auf LangX')
-    expect(de('share.cardStreakCaption', { count: 7 })).toBe('Tage in Folge auf LangX')
+    expect(de('share.cardStreakCaption', { count: 1 })).toBe('Tag in Folge auf Tarseen')
+    expect(de('share.cardStreakCaption', { count: 7 })).toBe('Tage in Folge auf Tarseen')
     const ar = createTranslate('ar')
-    expect(ar('share.cardStreakCaption', { count: 2 })).toBe('يومان متتاليان في LangX')
+    expect(ar('share.cardStreakCaption', { count: 2 })).toBe('يومان متتاليان في Tarseen')
   })
 
   it('counts the messages a chat still needs before photos, in every Russian form', () => {

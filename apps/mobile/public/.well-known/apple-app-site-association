@@ -2,7 +2,7 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["8F63M4JH8P.tech.newchapter.languageXchange"],
+        "appIDs": ["8F63M4JH8P.com.alhaq.tarseen"],
         "components": [
           {
             "/": "/.well-known/*",
@@ -18,6 +18,6 @@
     ]
   },
   "webcredentials": {
-    "apps": ["8F63M4JH8P.tech.newchapter.languageXchange"]
+    "apps": ["8F63M4JH8P.com.alhaq.tarseen"]
   }
 }

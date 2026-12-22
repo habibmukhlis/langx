@@ -101,7 +101,7 @@ export const en = {
     proTitle: 'Go further with Pro',
     proButton: 'See what Pro adds',
     inviteTitle: 'Learn with a friend',
-    guestTitle: 'Make LangX yours',
+    guestTitle: 'Make Tarseen yours',
     guestBody:
       'With an account you can write to people, keep a streak and save what you learn in Echo.',
     /**
@@ -160,7 +160,7 @@ export const en = {
     sourceCamera: 'Take a photo',
     sourceLibrary: 'Choose from library',
     cameraTitle: 'Camera',
-    cameraPermission: 'LangX needs permission to use your camera.',
+    cameraPermission: 'Tarseen needs permission to use your camera.',
   },
   /** v3's drawn faces, worn until a photo replaces them. */
   avatar: {
@@ -193,7 +193,7 @@ export const en = {
     saved: 'Saved',
     saveFailed: 'Couldn’t save it',
     saveDenied:
-      'LangX needs permission to add photos and videos to your library. You can allow it in Settings.',
+      'Tarseen needs permission to add photos and videos to your library. You can allow it in Settings.',
   },
   /**
    * A photo or a video sent to be seen once, or once and replayed once, and
@@ -237,8 +237,8 @@ export const en = {
     openFailed: 'Couldn’t open it. Try again.',
     onlyRecipient: 'Only the person you sent it to can open it.',
     report: 'Report',
-    cameraPermission: 'LangX needs permission to use your camera.',
-    microphonePermission: 'LangX needs your microphone to record a video with sound.',
+    cameraPermission: 'Tarseen needs permission to use your camera.',
+    microphonePermission: 'Tarseen needs your microphone to record a video with sound.',
     cameraUnavailable:
       'The camera isn’t available here. Choose a photo or video from your library instead.',
     captureFailed: 'Couldn’t take that. Try again.',
@@ -362,7 +362,7 @@ export const en = {
       'For you is matched to your languages, Active is who has just been here, Nearby uses your location once you share it, and New is who has just joined.',
     discoverCardTitle: 'Start here',
     discoverCardBody:
-      'Open anyone to read their profile. Saying hello first is how almost every exchange on LangX begins.',
+      'Open anyone to read their profile. Saying hello first is how almost every exchange on Tarseen begins.',
     tabChatsTitle: 'Where replies land',
     tabEchoTitle: 'Echo',
     tabEchoBody: 'Keep a sentence from any chat and it comes back until you know it.',
@@ -857,12 +857,12 @@ export const en = {
 
   location: {
     useMyLocation: 'Use my location',
-    deniedTitle: 'Location is off for LangX',
+    deniedTitle: 'Location is off for Tarseen',
     openSettings: 'Open settings',
     failedTitle: 'Could not read your location',
     noCountry: 'We could not tell which country that is.',
     countryUpdated: 'Country updated.',
-    denied: 'LangX needs location permission to do this. You can grant it in your device settings.',
+    denied: 'Tarseen needs location permission to do this. You can grant it in your device settings.',
     disabled: 'Location services are turned off on this device.',
     unavailable: 'Could not get a location right now. Try again in a moment.',
     unavailableTitle: 'Location unavailable',
@@ -879,29 +879,29 @@ export const en = {
       rowBody: 'Where to turn it on, and what to do if your phone stopped asking.',
       grantedTitle: 'Location is on',
       grantedBody:
-        'LangX can read a rough position while you are using it. You can take that back in your device settings whenever you like.',
-      askableTitle: 'LangX needs your location',
+        'Tarseen can read a rough position while you are using it. You can take that back in your device settings whenever you like.',
+      askableTitle: 'Tarseen needs your location',
       askableBody:
         'Nearby sorts people by roughly how far away they are. Nothing precise is stored, and nobody sees more than a rough distance.',
       allow: 'Allow location',
       blockedTitle: 'Your device will not ask again',
       blockedBody:
-        'Location was declined for LangX, so the app can no longer bring up the permission dialog. You can still grant it in your device settings.',
+        'Location was declined for Tarseen, so the app can no longer bring up the permission dialog. You can still grant it in your device settings.',
       iosStep1: 'Open Settings',
-      iosStep2: 'Find LangX in the list',
+      iosStep2: 'Find Tarseen in the list',
       iosStep3: 'Tap Location and choose “While Using the App”',
       androidStep1: 'Open Settings',
-      androidStep2: 'Go to Apps → LangX',
+      androidStep2: 'Go to Apps → Tarseen',
       androidStep3: 'Tap Permissions → Location',
       androidStep4: 'Choose “Allow only while using the app”',
       servicesOffTitle: 'Location is off on this device',
       servicesOffBodyIos:
-        'LangX has permission, but Location Services is switched off for the whole phone. Turn it back on in Settings → Privacy & Security → Location Services.',
+        'Tarseen has permission, but Location Services is switched off for the whole phone. Turn it back on in Settings → Privacy & Security → Location Services.',
       servicesOffBodyAndroid:
-        'LangX has permission, but location is switched off for the whole device. Turn it back on in Settings → Location.',
+        'Tarseen has permission, but location is switched off for the whole device. Turn it back on in Settings → Location.',
       webTitle: 'Your browser decides this one',
       webBody:
-        'Location permission belongs to the browser here, not to LangX. Look for the location icon in the address bar, or allow location in this site’s settings.',
+        'Location permission belongs to the browser here, not to Tarseen. Look for the location icon in the address bar, or allow location in this site’s settings.',
       howTo: 'How to turn it on',
     },
   },
@@ -915,7 +915,7 @@ export const en = {
   suspended: {
     title: 'Your account is suspended',
     untilBody:
-      'A report about your account was reviewed by a person. You cannot use LangX until {until}, and your profile is hidden from Discover and search.',
+      'A report about your account was reviewed by a person. You cannot use Tarseen until {until}, and your profile is hidden from Discover and search.',
     permanentBody:
       'A report about your account was reviewed by a person, and your account is suspended permanently. Your profile is hidden from Discover and search.',
     reasonLabel: 'Reason',
@@ -946,11 +946,11 @@ export const en = {
 
   gate: {
     maintenanceTitle: 'Back shortly',
-    maintenanceBody: 'LangX is briefly unavailable while we finish some work.',
+    maintenanceBody: 'Tarseen is briefly unavailable while we finish some work.',
     maintenanceUntil: '{message}\n\nExpected back: {until}',
     updateTitle: 'Update to continue',
     updateBody:
-      'This version of LangX is no longer supported. Update to the latest one to keep using it.',
+      'This version of Tarseen is no longer supported. Update to the latest one to keep using it.',
   },
 
   /**
@@ -962,7 +962,7 @@ export const en = {
     downloaded: 'A new version is ready.',
     restart: 'Restart now',
     bannerTitle: 'A new version is out',
-    bannerBody: 'Update to get the latest LangX.',
+    bannerBody: 'Update to get the latest Tarseen.',
     dismiss: 'Dismiss',
   },
 
@@ -1023,8 +1023,8 @@ export const en = {
     haveAccount: 'Already have an account? ',
     createAccount: 'Create your account',
     minimumAge: {
-      one: 'You must be {count}+ to use LangX.',
-      other: 'You must be {count}+ to use LangX.',
+      one: 'You must be {count}+ to use Tarseen.',
+      other: 'You must be {count}+ to use Tarseen.',
     },
     acceptTerms: 'I have read and agree to the',
     acceptTermsAnd: ' and the ',
@@ -1060,11 +1060,11 @@ export const en = {
       other:
         'That sign-in link has already been used or has expired. Ask for a new one and tap it within {count} minutes.',
     },
-    openLinkTitle: 'Sign in to LangX',
+    openLinkTitle: 'Sign in to Tarseen',
     openLinkBody:
       'You followed a sign-in link. Tap the button to finish signing in on this device.',
     openLinkButton: 'Sign in',
-    openInApp: 'Open in the LangX app',
+    openInApp: 'Open in the Tarseen app',
     verifyLinkTitle: 'Confirm your email',
     verifyLinkBody:
       'You followed a verification link. Tap the button to finish setting up your account on this device.',
@@ -1109,8 +1109,8 @@ export const en = {
     nameFromSignUp: 'From your sign-up. Change it if you like.',
     aboutYouOptional: 'About you (optional)',
     tooYoung: {
-      one: 'LangX is for people aged {count} and over.',
-      other: 'LangX is for people aged {count} and over.',
+      one: 'Tarseen is for people aged {count} and over.',
+      other: 'Tarseen is for people aged {count} and over.',
     },
     photo: {
       picker: { title: 'Or pick another drawn face', keep: 'Keep this face' },
@@ -1120,7 +1120,7 @@ export const en = {
       'We drew you a face. A real photo makes people far more likely to say hello — and the bio is optional too.',
     drawnFace: 'Drawn for you. It stays until a photo replaces it.',
     photoUnavailable: 'Photos unavailable',
-    photoPermission: 'LangX needs access to your photos to set a picture.',
+    photoPermission: 'Tarseen needs access to your photos to set a picture.',
     photoUploadFailed: 'That picture did not upload. You can try again or skip.',
     addPhoto: 'Add a photo',
     changePhoto: 'Change photo',
@@ -1133,11 +1133,11 @@ export const en = {
     handleTitle: 'Choose a username',
     handlePlaceholder: 'alex',
     handleReserved: '@{handle} is reserved for you',
-    handleReservedBody: 'Your username from the old LangX. You can claim it back, once.',
+    handleReservedBody: 'Your username from the old Tarseen. You can claim it back, once.',
     handleAvailable: '@{handle} is available ✓',
     handleTaken: '@{handle} is taken',
     handleCheckFailed: 'Could not check that username. Tap to try again.',
-    startUsing: 'Start using LangX',
+    startUsing: 'Start using Tarseen',
     profileFailed: 'Could not create your profile. Try again.',
     doneTitle: 'You’re in',
     doneHandle: '@{handle} is yours.',
@@ -1160,14 +1160,14 @@ export const en = {
   welcomeBack: {
     restoringTitle: 'Restoring your profile',
     restoringBody:
-      'Your LangX account is coming back — your languages, your photos and your streak. This can take a moment; please stay on this screen.',
+      'Your Tarseen account is coming back — your languages, your photos and your streak. This can take a moment; please stay on this screen.',
     startExploring: 'Start exploring',
     title: 'Welcome back',
     subtitle: 'Here is what came with you.',
     handleTitle: '@{handle}',
     handleBody: 'Your username is yours again — nobody else could claim it.',
     handleBodyChoose:
-      'The old LangX named you this. Nobody else can take it — but you can pick your own.',
+      'The old Tarseen named you this. Nobody else can take it — but you can pick your own.',
     handleChoose: 'Pick my own username',
     conversations: {
       one: '{count} conversation restored',
@@ -1223,7 +1223,7 @@ export const en = {
     primingBody:
       'When someone messages you, a nudge at {hour}:00 if your streak is about to break, and once a day how many people viewed your profile.',
     notNow: 'Not now',
-    microphonePermission: 'LangX needs microphone access to record a voice message.',
+    microphonePermission: 'Tarseen needs microphone access to record a voice message.',
     /**
      * The one place that explains notification permission, exactly as
      * `location.guide` is for location. Four states, because "turn it on" is
@@ -1235,27 +1235,27 @@ export const en = {
       rowBody: 'Where to turn notifications on, and what to do if your phone stopped asking.',
       grantedTitle: 'Notifications are on',
       grantedBody:
-        'This phone can receive notifications from LangX. Which ones you get is the list on the previous screen, and you can take the permission back in your device settings whenever you like.',
-      askableTitle: 'LangX cannot notify you yet',
+        'This phone can receive notifications from Tarseen. Which ones you get is the list on the previous screen, and you can take the permission back in your device settings whenever you like.',
+      askableTitle: 'Tarseen cannot notify you yet',
       askableBody:
         'A message arriving, a nudge if your streak is about to break, and once a day how many people looked at your profile. Nothing is sent while you are reading a chat.',
       allow: 'Allow notifications',
       blockedTitle: 'Your device will not ask again',
       blockedBody:
-        'Notifications were declined for LangX, so the app can no longer bring up the permission dialog. You can still turn them on in your device settings.',
+        'Notifications were declined for Tarseen, so the app can no longer bring up the permission dialog. You can still turn them on in your device settings.',
       iosStep1: 'Open Settings',
-      iosStep2: 'Find LangX in the list',
+      iosStep2: 'Find Tarseen in the list',
       iosStep3: 'Tap Notifications and turn on “Allow Notifications”',
       androidStep1: 'Open Settings',
-      androidStep2: 'Go to Apps → LangX',
+      androidStep2: 'Go to Apps → Tarseen',
       androidStep3: 'Tap Notifications',
-      androidStep4: 'Turn on “All LangX notifications”',
+      androidStep4: 'Turn on “All Tarseen notifications”',
       silencedTitle: 'Silenced on this phone',
       silencedBody:
-        'Your device allows notifications, but they are switched off for this phone in LangX. Turn “Notifications on this phone” back on, one screen up — your other devices are unaffected either way.',
+        'Your device allows notifications, but they are switched off for this phone in Tarseen. Turn “Notifications on this phone” back on, one screen up — your other devices are unaffected either way.',
       webTitle: 'No push in a browser',
       webBody:
-        'Notifications reach you on the LangX app for iPhone or Android. This page has nothing to switch on here.',
+        'Notifications reach you on the Tarseen app for iPhone or Android. This page has nothing to switch on here.',
       openSettings: 'Open settings',
     },
   },
@@ -1340,8 +1340,8 @@ export const en = {
       other: 'New chats left today: {count} of {total}',
     },
     chatsLeftNote: 'Replies never count.',
-    newOnLangx: 'New on LangX',
-    helloNewcomer: 'Say hello to {name}, new on LangX',
+    newOnLangx: 'New on Tarseen',
+    helloNewcomer: 'Say hello to {name}, new on Tarseen',
     /** Only where the card carries `repliesWithinDay`: never a rate or a count. */
     repliesWithinDay: 'Usually replies within a day',
     changeFilters: 'Change filters',
@@ -1519,12 +1519,12 @@ export const en = {
     meetingDeclined: 'Declined',
     meetingCancelled: 'Withdrawn',
     meetingAddToCalendar: 'Add to calendar',
-    meetingSummary: 'LangX with {name}',
+    meetingSummary: 'Tarseen with {name}',
     meetingCalendarFailed: 'Could not add this to a calendar from here.',
     meetingCalendarAdded: 'Added to your calendar',
     meetingCalendarPermissionTitle: 'Calendar access',
     meetingCalendarPermission:
-      'LangX needs permission to add the session. You can turn it on in Settings.',
+      'Tarseen needs permission to add the session. You can turn it on in Settings.',
     meetingCalendarNone: 'There is no calendar on this device to add it to.',
     meetingYourTime: '{time} your time',
     meetingTheirTime: '{time} theirs',
@@ -1590,8 +1590,8 @@ export const en = {
     rewardBothAmount: { one: '+{count} for both', other: '+{count} for both' },
     rewardStreak: { one: '{count}-day streak', other: '{count}-day streak' },
     celebrateStreakBody: {
-      one: 'You have practised on LangX {count} day in a row.',
-      other: 'You have practised on LangX {count} days in a row.',
+      one: 'You have practised on Tarseen {count} day in a row.',
+      other: 'You have practised on Tarseen {count} days in a row.',
     },
     celebrateStreakNote: { one: 'token for reaching it', other: 'tokens for reaching it' },
     rewardAnnounceJoin: '{said}. {next}',
@@ -1643,7 +1643,7 @@ export const en = {
     attachmentFailed: 'That attachment could not be sent. Try again.',
     photosTitle: 'Photos',
     dropToAttach: 'Drop to attach',
-    photosPermission: 'LangX needs permission to open your photo library.',
+    photosPermission: 'Tarseen needs permission to open your photo library.',
     microphoneTitle: 'Microphone',
     translationUnavailable: 'Translation unavailable',
     translationQuota: 'You’ve reached today’s translation limit. Pro has unlimited translations.',
@@ -1662,7 +1662,7 @@ export const en = {
     wordSeePlans: 'See the plans',
     sayHello: 'Say hello to {name}…',
     /** Above a first message's composer when the profile says this hello is free (`freeHello`). */
-    newcomerHelloFree: 'New on LangX — this hello won’t count toward your new chats.',
+    newcomerHelloFree: 'New on Tarseen — this hello won’t count toward your new chats.',
     /** The conversation-starter chips above an empty or quiet thread's composer. */
     topicsShuffle: 'Other topics',
     topicChip: 'Conversation starter: {topic}',
@@ -1860,7 +1860,7 @@ export const en = {
    */
   moderation: {
     title: 'Moderation',
-    lead: 'Open reports you can decide. The LangX team reviews every decision, with the reason you give.',
+    lead: 'Open reports you can decide. The Tarseen team reviews every decision, with the reason you give.',
     empty: 'No open reports right now. Thank you for looking.',
     aboutPost: 'Post',
     aboutComment: 'Comment',
@@ -2045,7 +2045,7 @@ export const en = {
     photoAttached: 'Photo attached',
     videoAttached: 'Video attached',
     voiceAttached: 'Voice note attached',
-    photosPermission: 'LangX needs access to your photos and videos to attach one.',
+    photosPermission: 'Tarseen needs access to your photos and videos to attach one.',
     attachmentFailed: 'The attachment did not upload. Try again.',
     mediaQuota: 'You have reached today’s attachment limit.',
     correctionsEmptyTitle: 'No corrections yet',
@@ -2183,7 +2183,7 @@ export const en = {
     proSheetBody: '{name} has {plan}. Here’s what it adds to the free plan:',
     modSheetTitle: 'What’s a moderator?',
     modSheetBody:
-      '{name} is a moderator — a member who helps keep LangX kind. Here’s what they do:',
+      '{name} is a moderator — a member who helps keep Tarseen kind. Here’s what they do:',
     modSheetReportsTitle: 'Review reports',
     modSheetReportsBody: 'They read what members report and decide what happens next.',
     modSheetSuspendTitle: 'Warn and suspend',
@@ -2193,7 +2193,7 @@ export const en = {
     },
     modSheetHideTitle: 'Hide posts and comments',
     modSheetHideBody: 'Anything that breaks the community rules.',
-    modSheetReviewed: 'Every decision a moderator makes is reviewed by the LangX team.',
+    modSheetReviewed: 'Every decision a moderator makes is reviewed by the Tarseen team.',
     modSheetApply: 'Want to become a mod?',
     modSheetRequirement: {
       one: 'Applying takes a {count}-day streak.',
@@ -2267,10 +2267,10 @@ export const en = {
     previewProfile: 'Preview my profile',
     previewProfileBody: 'See your profile the way other people do',
     shareProfile: 'Share my profile',
-    shareMessage: 'Practise languages with me on LangX: {url}',
+    shareMessage: 'Practise languages with me on Tarseen: {url}',
     badges: 'Badges',
     invite: 'Invite a friend',
-    inviteBody: 'Earn tokens when they have a real conversation on LangX',
+    inviteBody: 'Earn tokens when they have a real conversation on Tarseen',
     dayStreak: 'Day streak',
     followsTitle: 'Followers and following',
     hiddenFromOthers: 'Hidden from others',
@@ -2304,15 +2304,15 @@ export const en = {
   },
 
   /**
-   * "How LangX works", behind the link at the foot of the Me tab. Each topic
+   * "How Tarseen works", behind the link at the foot of the Me tab. Each topic
    * describes what the app does today, and the rules are
    * `docs/community-guidelines.md`'s list — change one, change the other.
    */
   howItWorks: {
-    title: 'How LangX works',
+    title: 'How Tarseen works',
     featuresSection: 'Learning features',
     gotIt: 'Got it',
-    whatTitle: 'What is LangX',
+    whatTitle: 'What is Tarseen',
     whatBody:
       'A place to practise a language with the people who speak it. Everyone you are matched with is native in a language you are learning and is learning one you speak — you teach yours, they teach theirs, and both of you get better.',
     whatBody2:
@@ -2326,10 +2326,10 @@ export const en = {
     helpPatient: 'Be patient. You are learning too.',
     rulesTitle: 'Unacceptable behaviour',
     rulesLead:
-      'LangX is for practising a language. Any of these can get an account suspended or removed for good.',
+      'Tarseen is for practising a language. Any of these can get an account suspended or removed for good.',
     rulesHarassment: 'Harassment, or keeping on after someone has stopped replying',
     rulesHate: 'Hate speech and slurs',
-    rulesSexual: 'Sexual content and unwanted advances — LangX is not a dating app',
+    rulesSexual: 'Sexual content and unwanted advances — Tarseen is not a dating app',
     rulesMinors: 'Anything that sexualises a minor',
     rulesImpersonation: 'Pretending to be someone else, or lying about your age',
     rulesPrivate: 'Posting someone else’s private information',
@@ -2360,7 +2360,7 @@ export const en = {
       'Share a photo, a video or a sentence. Want help with it? Tick Correction needed or Pronunciation needed and someone native will answer. Then do the same for somebody else.',
     streakTitle: 'Streaks and tokens',
     streakBody:
-      'Opening LangX each day keeps your streak alive. Talking and teaching earn tokens, which you can spend on a streak freeze or a new look for your profile.',
+      'Opening Tarseen each day keeps your streak alive. Talking and teaching earn tokens, which you can spend on a streak freeze or a new look for your profile.',
     discoverTitle: 'Find a partner',
     discoverBody:
       'Everyone in Discover speaks a language you are learning and is learning one you speak. For you is matched to your languages, Active is who has just been around, Nearby uses your location once you share it, and New is who has just joined. Open a profile and say hello — that is how almost every exchange here begins.',
@@ -2487,7 +2487,7 @@ export const en = {
     opensInBrowser: 'Each one opens in the browser.',
   },
   /**
-   * The words every product page shares — Venus, Copilot, LangX Token and
+   * The words every product page shares — Venus, Copilot, Tarseen Token and
    * Transparency (`components/product/`). A page's own words are in its own
    * namespace; only what all four say the same way is here.
    */
@@ -2525,7 +2525,7 @@ export const en = {
   },
   kitchen: {
     title: 'Our Kitchen',
-    intro: 'Where LangX is made, and everyone who makes it.',
+    intro: 'Where Tarseen is made, and everyone who makes it.',
     dataCredit: 'Place names from GeoNames, licensed under CC BY 4.0.',
     footer: 'Built in the open, by the people who use it.',
     contributors: 'Contributors',
@@ -2536,7 +2536,7 @@ export const en = {
     patron: 'Be a patron',
     sponsor: 'Sponsor us on GitHub',
     followX: 'Follow us on X',
-    token: 'LangX Token',
+    token: 'Tarseen Token',
     tokenWebsite: 'Token website',
     litepaper: 'Litepaper',
     about: 'About us',
@@ -2566,7 +2566,7 @@ export const en = {
   transparency: {
     page: {
       title: 'Transparency',
-      tagline: 'LangX is made in the open: the code is public, and so are the numbers.',
+      tagline: 'Tarseen is made in the open: the code is public, and so are the numbers.',
       factOpenSource: 'Open source',
       factOpenNumbers: 'Open numbers',
       factTotals: 'Totals only',
@@ -2583,8 +2583,8 @@ export const en = {
       numbersTitle: 'The numbers',
       /** `{count}` is `PUBLIC_STATS_TTL_MS` in minutes. */
       numbersIntro: {
-        one: 'Counted from LangX’s own database, at most once every {count} minute.',
-        other: 'Counted from LangX’s own database, at most once every {count} minutes.',
+        one: 'Counted from Tarseen’s own database, at most once every {count} minute.',
+        other: 'Counted from Tarseen’s own database, at most once every {count} minutes.',
       },
       /** One total read as one item: its name, the number, then what it counts. */
       totalA11y: '{label}: {amount}. {hint}',
@@ -2630,8 +2630,8 @@ export const en = {
       activeBody: 'Members whose streak has not ended yet — not only those who came today.',
       activeValue: { one: '{amount} member', other: '{amount} members' },
       /** Venus's row under the streaks, one line for each side of `flags.venusStories`. */
-      venusBody: 'LangX’s cat has a short video for your streak days.',
-      venusBodySoon: 'LangX’s cat is getting short videos for your streak days.',
+      venusBody: 'Tarseen’s cat has a short video for your streak days.',
+      venusBodySoon: 'Tarseen’s cat is getting short videos for your streak days.',
       trustTitle: 'Your data and your safety',
       auditTitle: 'The rules are in the code',
       auditBody:
@@ -2648,22 +2648,22 @@ export const en = {
       securityTitle: 'Found a hole?',
       securityBody: 'Report it privately, not in a public issue. You hear back within a week.',
       securityLink: 'Security policy',
-      supportTitle: 'Support LangX',
+      supportTitle: 'Support Tarseen',
       /**
        * The rating row's words. Store rules: ask for a rating and a few words,
        * never for a number of stars, and offer nothing for it.
        */
-      rateTitle: 'Rate and review LangX',
+      rateTitle: 'Rate and review Tarseen',
       rateBody: 'A rating and a few words from you help others find us.',
-      /** The button, beside five drawn stars: the verb alone, since the title names LangX. */
+      /** The button, beside five drawn stars: the verb alone, since the title names Tarseen. */
       rateAction: 'Rate',
       proTitle: 'Go Pro',
-      proBody: 'Pro is what pays for the servers and keeps LangX going.',
+      proBody: 'Pro is what pays for the servers and keeps Tarseen going.',
       proTitleMember: 'You are on Pro',
-      proBodyMember: 'Thank you. Pro is what pays for the servers and keeps LangX going.',
+      proBodyMember: 'Thank you. Pro is what pays for the servers and keeps Tarseen going.',
       qReal: 'Are the numbers real?',
       aReal:
-        'Yes. They are counted from LangX’s own database by code anyone can read — the same code that answers this page. Nobody types them in, and none of them is rounded.',
+        'Yes. They are counted from Tarseen’s own database by code anyone can read — the same code that answers this page. Nobody types them in, and none of them is rounded.',
       qRevenue: 'Why is there no revenue here?',
       aRevenue:
         'Because a number that has been published cannot be taken back. Revenue, subscriptions, conversion, retention and where members come from would hand our plans to anyone who asked, so they are never on this page.',
@@ -2680,7 +2680,7 @@ export const en = {
       qMine: 'Is my data on this page?',
       aMine:
         'Only inside the totals. You are one of the members, and one in each language you list, but the page holds no names, no profiles and no messages, and its smallest group is a whole language — nothing on it narrows down to you.',
-      qOpen: 'Is LangX really open source?',
+      qOpen: 'Is Tarseen really open source?',
       aOpen:
         'Yes. The app, the server and the code behind this page are in one public repository under the BSD-3 licence: anyone can read it, run their own copy and build on it, as long as the licence’s notice goes with it.',
       qSafe: 'If the code is public, is it safe?',
@@ -2688,7 +2688,7 @@ export const en = {
         'Public code is not the weak point, because nothing depends on it being secret. Every limit and permission is checked on the server, so reading how it works does not get anyone around it, and no password or key is ever in the code.',
       /** The one place the phrase may appear: the question, answered with a plain no. */
       qE2E: 'Are my messages end-to-end encrypted?',
-      aE2E: 'No. Messages are kept on LangX’s servers in a form LangX can read: when a conversation is reported, moderators read the messages that led up to it. What protects them is that only the two people in a conversation can open it — the server checks that on every request and every live update, and again after a block — and that everything between the app and the server travels over HTTPS.',
+      aE2E: 'No. Messages are kept on Tarseen’s servers in a form Tarseen can read: when a conversation is reported, moderators read the messages that led up to it. What protects them is that only the two people in a conversation can open it — the server checks that on every request and every live update, and again after a block — and that everything between the app and the server travels over HTTPS.',
       qExport: 'Can I export or delete my data?',
       /** `{settings}` › `{account}` is where both are. `{count}` is `ACCOUNT_DELETION_GRACE_DAYS`. */
       aExport: {
@@ -2699,10 +2699,10 @@ export const en = {
       qContribute: 'How do I contribute?',
       /** `{contribute}` and `{issues}` are the names of the two rows above. */
       aContribute:
-        'Start with {contribute}, above: it shows how to run LangX on your own computer and what a change needs before you send it. {issues} lists what is open.',
-      qSupport: 'How can I support LangX?',
+        'Start with {contribute}, above: it shows how to run Tarseen on your own computer and what a change needs before you send it. {issues} lists what is open.',
+      qSupport: 'How can I support Tarseen?',
       aSupport:
-        'Going Pro helps most: the subscription is what pays for the servers and keeps LangX going. You can also sponsor us on GitHub, become a patron, or join us on Discord — the links are above.',
+        'Going Pro helps most: the subscription is what pays for the servers and keeps Tarseen going. You can also sponsor us on GitHub, become a patron, or join us on Discord — the links are above.',
       qVulnerability: 'I found a vulnerability. What do I do?',
       /** `{policy}` is the name of the row above that opens the security policy. */
       aVulnerability:
@@ -2715,7 +2715,7 @@ export const en = {
     title: 'Your streak',
     historyBody: 'Every day of the last two months, and what counted',
     leaderboardBody: 'Who has the longest run right now, and ever',
-    /** The streak page's row into LangX Token's page, beside History, Leaderboard and Venus. */
+    /** The streak page's row into Tarseen Token's page, beside History, Leaderboard and Venus. */
     tokenBody: 'Tokens your milestones earn, and how to spend them',
     protectTitle: 'Protect your streak',
     protectBody: {
@@ -2778,7 +2778,7 @@ export const en = {
     rungToGo: { one: '{count} to go', other: '{count} to go' },
     rungProgress: { one: '{done} of {count} day', other: '{done} of {count} days' },
     noStreakTitle: 'No streak yet',
-    noStreakBody: 'A day counts when you open LangX or practise. Today can be day one.',
+    noStreakBody: 'A day counts when you open Tarseen or practise. Today can be day one.',
     /*
      * The redesign's streak history (`StreakHistoryScreenV3`). Its legend
      * reuses `checkedInUnknownTime`, `openedOnly`, `bought` and `missed`, so a
@@ -2823,7 +2823,7 @@ export const en = {
     usernameTitle: 'Change your username',
     usernameIntro: 'You are @{handle}. Pick the username you want instead.',
     usernameIntroV1:
-      'When you joined the old LangX it named you @{handle}. You never picked that, so you can pick one now.',
+      'When you joined the old Tarseen it named you @{handle}. You never picked that, so you can pick one now.',
     usernameHint: 'Letters, numbers and underscores. This is how people find you.',
     usernameEvery: {
       one: 'You can change this once a day. Links and QR codes with your old username keep working until you change it again.',
@@ -2833,7 +2833,7 @@ export const en = {
     usernameSave: 'Change username',
     usernameSaved: 'You are @{handle} now.',
     usernameFailed: 'Could not change your username. Try again.',
-    usernameReserved: '@{handle} belongs to another account from the old LangX.',
+    usernameReserved: '@{handle} belongs to another account from the old Tarseen.',
     usernameCooldown: 'You are @{handle}. You can change it again on {date}.',
     usernameConfirmTitle: 'Change your username?',
     usernameConfirmBody: {
@@ -2897,13 +2897,13 @@ export const en = {
     appIconSeePro: 'See {plan}',
     appIconNotNow: 'Not now',
     // The app's name under its icon, as the home screen prints it. Not translated.
-    appIconAppName: 'LangX',
+    appIconAppName: 'Tarseen',
     showWeekChart: 'Show this week’s chart',
     showWeekChartBody: 'Which days you sent messages and corrections, on your profile.',
     voiceCredits: 'Voices and licences',
     moderators: 'Moderators',
     moderatorsBody:
-      'Members who help keep LangX safe. The LangX team reviews every decision they make.',
+      'Members who help keep Tarseen safe. The Tarseen team reviews every decision they make.',
     moderatorsEmpty: 'No moderators yet.',
     voiceCreditsBody:
       'Messages are read aloud by open-source voice models. Most ask nothing of us; the ones below are licensed on the condition that we credit the people who recorded them.',
@@ -2955,7 +2955,7 @@ export const en = {
     showIntro: 'Show intro again',
     showTour: 'Replay the tour',
     showTourBody: 'Walk through the Discovery screen again, one step at a time.',
-    rateApp: 'Rate LangX',
+    rateApp: 'Rate Tarseen',
     exportData: 'Export my data',
     exportDataPreparing: 'Preparing your file…',
     exportDataFailed: 'Couldn’t export your data',
@@ -3259,7 +3259,7 @@ export const en = {
     todayPeople: { one: 'person', other: 'people' },
     seeHistory: 'See your history',
     /**
-     * LangX Token's page (`TokenScreenV3`, built by `lib/tokenPage.ts`). Held
+     * Tarseen Token's page (`TokenScreenV3`, built by `lib/tokenPage.ts`). Held
      * to `docs/token-messaging-brief.md` word for word: an in-app point that
      * is earned and spent here and nowhere else. Every number arrives from
      * `TOKEN_RULES` or the catalogue as `{amount}`, never typed, and
@@ -3267,8 +3267,8 @@ export const en = {
      * the negations the brief itself uses are named there one by one.
      */
     page: {
-      title: 'LangX Token',
-      tagline: 'Points you earn by talking and teaching, and spend inside LangX.',
+      title: 'Tarseen Token',
+      tagline: 'Points you earn by talking and teaching, and spend inside Tarseen.',
       factPoints: 'In-app points',
       factBought: 'Can’t be bought',
       factTraded: 'Can’t be traded',
@@ -3345,14 +3345,14 @@ export const en = {
       notCash: 'Not cash',
       notCashBody: 'It can’t be sold, swapped for money or sent to anyone.',
       notCrypto: 'Not a cryptocurrency',
-      notCryptoBody: 'There’s no chain and no market. It stays in LangX.',
+      notCryptoBody: 'There’s no chain and no market. It stays in Tarseen.',
       notPro: 'Not a way to pay for Pro',
       notProBody: 'Pro is a subscription. Tokens don’t unlock any part of it.',
       faq: {
         crypto: 'Is it a cryptocurrency?',
         /** The brief's one-line version, as an answer. */
         cryptoAnswer:
-          'No. It’s a point you earn and spend inside LangX. It can’t be bought, sold, traded, staked or withdrawn, and it never will be.',
+          'No. It’s a point you earn and spend inside Tarseen. It can’t be bought, sold, traded, staked or withdrawn, and it never will be.',
         price: 'Does it have a price? Can I buy it?',
         priceAnswer:
           'No. There’s no price and no way to buy tokens, with money or anything else. You earn them.',
@@ -3369,7 +3369,7 @@ export const en = {
           'There’s no single daily total. Messages count up to {messages} a day, Echo sessions up to {sessions} a day, and a pool share is at most {cap}. Corrections have no total, only {corrections} a day on any one person’s sentences.',
         rank: 'Does spending lower my rank?',
         rankAnswer: 'No. Leaderboards count what you earned, so spending never moves you down.',
-        before: 'I used LangX before. Did my tokens come with me?',
+        before: 'I used Tarseen before. Did my tokens come with me?',
         beforeAnswer:
           'Yes. Your balance comes over divided by {divisor}, to fit the new app, so less than {divisor} comes to nothing. You also get a bonus of {bonus} for coming back.',
       },
@@ -3386,7 +3386,7 @@ export const en = {
     share: 'Share the link',
     copy: 'Copy the link',
     copied: 'Link copied',
-    shareMessage: 'Practise languages with me on LangX: {url}',
+    shareMessage: 'Practise languages with me on Tarseen: {url}',
     howTitle: 'How it works',
     step1: 'Send your link to somebody learning your language.',
     /**
@@ -3478,7 +3478,7 @@ export const en = {
     bounty: 'Bug bounty',
     reportReward: 'Report reward',
     moderatorReward: 'Moderator reward',
-    adminGift: 'Gift from LangX',
+    adminGift: 'Gift from Tarseen',
     proMonthly: 'Pro monthly gift',
     echo: 'Echo session',
   },
@@ -3496,7 +3496,7 @@ export const en = {
     taglineQalam: 'Ink and the tools of writing, from a reed pen to a wax seal.',
     taglineTable: 'Twelve dishes you would describe to a partner from somewhere else.',
     taglineVenus:
-      'LangX’s own cat, free for everyone: sixty stickers for hello, thanks, lol and good night.',
+      'Tarseen’s own cat, free for everyone: sixty stickers for hello, thanks, lol and good night.',
     count: {
       one: '{count} sticker',
       other: '{count} stickers',
@@ -4015,7 +4015,7 @@ export const en = {
         one: 'Be a member for {formatted} day',
         other: 'Be a member for {formatted} days',
       },
-      origin: 'Be on LangX v1',
+      origin: 'Be on Tarseen v1',
       languages: {
         one: 'Practise {formatted} language',
         other: 'Practise {formatted} languages',
@@ -4047,7 +4047,7 @@ export const en = {
       messages: 'Every message you send counts.',
       tokens: 'Everything you have ever earned counts. Spending never takes one back.',
       veteran: 'Counted from the day you joined.',
-      origin: 'For the people who were here for LangX v1.',
+      origin: 'For the people who were here for Tarseen v1.',
       languages:
         'Languages you practise in Echo or write posts in count, besides the ones you speak natively.',
       calls: 'A call counts once it lasts 5 minutes or more, whoever placed it.',
@@ -4080,7 +4080,7 @@ export const en = {
       },
       origin: {
         title: 'Early Adopter',
-        body: 'You were on LangX v1.',
+        body: 'You were on Tarseen v1.',
       },
       languages: {
         title: 'Languages',
@@ -4172,9 +4172,9 @@ export const en = {
 
   shared: {
     missingTitle: 'Nothing here',
-    missingBody: 'No LangX profile answers to @{handle}.',
-    ctaBody: '{name} practises languages on LangX. Join to say hello.',
-    ctaLabel: 'Open LangX',
+    missingBody: 'No Tarseen profile answers to @{handle}.',
+    ctaBody: '{name} practises languages on Tarseen. Join to say hello.',
+    ctaLabel: 'Open Tarseen',
     inviteBody: {
       one: '{name} invited you. Sign up and have a real conversation with someone, and you start with {total} token; {name} earns {activation} — up to {max} if you ever go paid. Free to join.',
       other:
@@ -4193,15 +4193,15 @@ export const en = {
   share: {
     cardTitle: 'Share as a picture',
     /* Under the streak's number on the card, so the unit agrees with it. */
-    cardStreakCaption: { one: 'day streak on LangX', other: 'day streak on LangX' },
-    cardBadgeCaption: 'badge earned on LangX',
+    cardStreakCaption: { one: 'day streak on Tarseen', other: 'day streak on Tarseen' },
+    cardBadgeCaption: 'badge earned on Tarseen',
     /*
      * The profile card: the pill on it, from Share profile or from Invite,
      * and the line under it on the card's page.
      */
     cardProfileHeadline: 'Practise languages with me',
     cardInviteHeadline: 'Learn a language with me',
-    cardProfileCaption: 'Find me on LangX',
+    cardProfileCaption: 'Find me on Tarseen',
     cardBody: 'Pick where it is going — the card is drawn to fit.',
     shapeStory: 'Instagram / TikTok story',
     shapeSquare: 'Instagram post',
@@ -4213,21 +4213,21 @@ export const en = {
     copiedText: 'Text copied',
     profile: 'Share profile',
     sendInChat: 'Send in a chat',
-    profileMessage: 'Meet {name} on LangX: {url}',
-    postMessage: '“{excerpt}” — {language} practice on LangX: {url}',
+    profileMessage: 'Meet {name} on Tarseen: {url}',
+    postMessage: '“{excerpt}” — {language} practice on Tarseen: {url}',
     streak: 'Share my streak',
     streakMessage: {
-      one: '🔥 {count}-day streak on LangX. Practise with me: {url}',
-      other: '🔥 {count}-day streak on LangX. Practise with me: {url}',
+      one: '🔥 {count}-day streak on Tarseen. Practise with me: {url}',
+      other: '🔥 {count}-day streak on Tarseen. Practise with me: {url}',
     },
     leaderboardMessage: {
-      week: 'I’m #{rank} on LangX this week. Practise with me: {url}',
-      month: 'I’m #{rank} on LangX this month. Practise with me: {url}',
-      year: 'I’m #{rank} on LangX this year. Practise with me: {url}',
-      all: 'I’m #{rank} on LangX, all time. Practise with me: {url}',
+      week: 'I’m #{rank} on Tarseen this week. Practise with me: {url}',
+      month: 'I’m #{rank} on Tarseen this month. Practise with me: {url}',
+      year: 'I’m #{rank} on Tarseen this year. Practise with me: {url}',
+      all: 'I’m #{rank} on Tarseen, all time. Practise with me: {url}',
     },
-    badgeMessage: 'I earned the “{label}” badge on LangX. Practise with me: {url}',
-    postMessageNoText: 'A {language} moment on LangX: {url}',
+    badgeMessage: 'I earned the “{label}” badge on Tarseen. Practise with me: {url}',
+    postMessageNoText: 'A {language} moment on Tarseen: {url}',
   },
 
   linkDevice: {
@@ -4257,12 +4257,12 @@ export const en = {
     title: 'Scan a code',
     body: 'Point the camera at the sign-in code on your computer, or at a friend’s profile code.',
     permissionTitle: 'Camera access needed',
-    permissionBody: 'LangX needs the camera to read a code. Nothing is recorded.',
+    permissionBody: 'Tarseen needs the camera to read a code. Nothing is recorded.',
     allow: 'Allow the camera',
     openSettings: 'Open Settings',
-    unknown: 'That is not a LangX code.',
+    unknown: 'That is not a Tarseen code.',
     webOnly:
-      'Scanning needs your phone’s camera. Open LangX on your phone and tap Scan a code in Settings.',
+      'Scanning needs your phone’s camera. Open Tarseen on your phone and tap Scan a code in Settings.',
     typeInstead: 'Type the code instead',
   },
 
@@ -4370,10 +4370,10 @@ export const en = {
       one: 'Calls unlock after one more message from them.',
       other: 'Calls unlock after {count} more messages from them.',
     },
-    micNeeded: 'LangX needs your microphone for calls. Allow it, then try again.',
+    micNeeded: 'Tarseen needs your microphone for calls. Allow it, then try again.',
     cameraNeeded:
-      'LangX needs your camera for video calls. Allow it, or answer without the camera.',
-    cameraBlocked: 'LangX can’t use your camera. Allow it, then try again.',
+      'Tarseen needs your camera for video calls. Allow it, or answer without the camera.',
+    cameraBlocked: 'Tarseen can’t use your camera. Allow it, then try again.',
     callNow: 'Call now',
     callBack: 'Call back',
     callAgain: 'Call again',
@@ -4616,7 +4616,7 @@ export const en = {
     subscribe: 'Subscribe',
     startFreeTrial: 'Start your free trial',
     eula: 'Terms of Use (EULA)',
-    planMark: 'LangX {plan}',
+    planMark: 'Tarseen {plan}',
     heroChats: 'Meet as many {language} speakers as you like',
     heroChatsAny: 'Start as many new chats as you like',
     heroViewers: 'See who viewed your profile',
@@ -4722,7 +4722,7 @@ export const en = {
   giftCode: {
     link: 'Have a gift code?',
     title: 'Redeem a gift code',
-    body: 'A gift code gives you months of LangX Pro. Type it as you got it — capitals don’t matter.',
+    body: 'A gift code gives you months of Tarseen Pro. Type it as you got it — capitals don’t matter.',
     label: 'Gift code',
     redeem: 'Redeem',
     close: 'Close',
@@ -4769,7 +4769,7 @@ export const en = {
     */
     unread: 'Unread',
     nothingUnread: 'Nothing unread',
-    openOnPhone: 'Open LangX on your phone',
+    openOnPhone: 'Open Tarseen on your phone',
     phoneNotReachable: 'Phone not reachable',
     reply: 'Reply',
     sending: 'Sending…',
@@ -4819,7 +4819,7 @@ export const en = {
   },
   recap: {
     meTitle: 'Your {month} recap',
-    meBody: 'Your month on LangX, ready to share.',
+    meBody: 'Your month on Tarseen, ready to share.',
     messages: {
       one: '{count} message',
       other: '{count} messages',
@@ -4830,8 +4830,8 @@ export const en = {
     },
     quiet: 'A quiet month. The next one has already started.',
     share: 'Share my month',
-    cardCaption: 'my month on LangX',
-    shareMessage: 'My {month} on LangX: {messages}, {reviews}. Practise with me: {url}',
+    cardCaption: 'my month on Tarseen',
+    shareMessage: 'My {month} on Tarseen: {messages}, {reviews}. Practise with me: {url}',
     failed: 'Could not load the recap.',
     /**
      * "Your Year": the same story over twelve months, where a month's words
@@ -4839,10 +4839,10 @@ export const en = {
      */
     year: {
       meTitle: 'Your {year} recap',
-      meBody: 'Your year on LangX, ready to share.',
+      meBody: 'Your year on Tarseen, ready to share.',
       quiet: 'A quiet year. The next one starts with one message.',
       share: 'Share my year',
-      cardCaption: 'my year on LangX',
+      cardCaption: 'my year on Tarseen',
       introKicker: 'Your year',
       introLine: 'A year of two languages. Here’s yours.',
       activeDaysLine: {
@@ -5014,7 +5014,7 @@ export const en = {
      * is not mistaken for the only way the words leave.
      */
     reportBody:
-      'The LangX team will see this answer, which can quote the words it was about, and which Copilot help wrote it. Nothing is sent to the other person.',
+      'The Tarseen team will see this answer, which can quote the words it was about, and which Copilot help wrote it. Nothing is sent to the other person.',
     /** Off until switched on; the draft it would send is shown under it. */
     reportIncludeQuestion: 'Also send what you wrote',
     /** Explain and Reply ideas: no draft to offer, and nothing of the chat beyond what the answer quotes. */
@@ -5130,7 +5130,7 @@ export const en = {
         '{settings} → {privacy} → {copilot}. Nothing more of yours goes to the AI provider.',
       trustReport: 'You can report an answer',
       trustReportBody:
-        'Tap “{report}” on any answer. The LangX team sees it; your partner does not.',
+        'Tap “{report}” on any answer. The Tarseen team sees it; your partner does not.',
       /** The official @copilot account, which does not take messages yet (`OFFICIAL_WRITABLE`). */
       accountTitle: 'The Copilot account',
       /** The grey badge on its card, drawn only while it is closed. */
@@ -5185,13 +5185,13 @@ export const en = {
      */
     page: {
       title: 'Venus',
-      tagline: 'LangX’s own cat. Her stickers are free for everyone.',
+      tagline: 'Tarseen’s own cat. Her stickers are free for everyone.',
       factVideos: 'Streak videos',
       factVideosSoon: 'Videos coming soon',
       factFree: 'Free',
       watchIntro: 'Watch the introduction',
       whoTitle: 'Who she is',
-      whoBody: 'Venus is LangX’s cat and mascot. Her stickers say the rest.',
+      whoBody: 'Venus is Tarseen’s cat and mascot. Her stickers say the rest.',
       doesTitle: 'What she does',
       videosTitle: 'A video for your day',
       videosBody:
@@ -5217,13 +5217,13 @@ export const en = {
       },
       linkTitle: 'More about Venus on langx.io',
       qWho: 'Who is Venus?',
-      aWho: 'LangX’s cat and mascot. Her sticker pack comes with every account, so she is in your sticker keyboard from the start.',
+      aWho: 'Tarseen’s cat and mascot. Her sticker pack comes with every account, so she is in your sticker keyboard from the start.',
       qWhenSoon: 'When do the videos come?',
       aWhenSoon:
         'They are not out yet. When they are, you will find them here and on your streak page.',
       qWhen: 'When does a new video come?',
       aWhen:
-        'As soon as your day counts. A day counts when you open LangX or practise. The video opens by itself the first time, and stays on your streak page for the rest of the day. A very long streak can go past the last day she has a video for.',
+        'As soon as your day counts. A day counts when you open Tarseen or practise. The video opens by itself the first time, and stays on your streak page for the rest of the day. A very long streak can go past the last day she has a video for.',
       qMissed: 'Can I watch days I missed?',
       aMissed:
         'Any day up to your longest streak, from this page. Days you have not reached yet stay locked until you get there.',
@@ -5234,7 +5234,7 @@ export const en = {
       aShare:
         'Yes. When a video ends, share it to your story or send it to a friend, or save it. In a browser that cannot share a file, it downloads instead.',
       qLanguage: 'Are the videos in my language?',
-      aLanguage: 'Yes. They play in the language LangX is set to.',
+      aLanguage: 'Yes. They play in the language Tarseen is set to.',
       qFree: 'Are her stickers free?',
       aFree: {
         one: 'Yes. Its {count} sticker comes with every account, from the start.',
@@ -5242,24 +5242,24 @@ export const en = {
       },
       qOtherApps: 'Can I use her stickers in other apps?',
       aOtherAppsBoth:
-        'The buttons above add her stickers to WhatsApp and Telegram. In LangX, every one works in every chat.',
+        'The buttons above add her stickers to WhatsApp and Telegram. In Tarseen, every one works in every chat.',
       aOtherAppsWhatsApp:
-        'If WhatsApp is on your phone, the button above adds her stickers to it. In LangX, every one works in every chat.',
+        'If WhatsApp is on your phone, the button above adds her stickers to it. In Tarseen, every one works in every chat.',
       /**
        * Where the WhatsApp button is not drawn — the web, or a phone without
        * WhatsApp — while the phone app does have it.
        */
       aOtherAppsWhatsAppPhone:
-        'On a phone with WhatsApp, this page in the LangX app has a button that adds her stickers to WhatsApp. In LangX, every one works in every chat.',
+        'On a phone with WhatsApp, this page in the Tarseen app has a button that adds her stickers to WhatsApp. In Tarseen, every one works in every chat.',
       aOtherAppsTelegram:
-        'The button above adds her stickers to Telegram. In LangX, every one works in every chat.',
+        'The button above adds her stickers to Telegram. In Tarseen, every one works in every chat.',
       /**
        * Where the WhatsApp button is not drawn — the web, or a phone without
        * WhatsApp — while the phone app does have it.
        */
       aOtherAppsTelegramWhatsAppPhone:
-        'The button above adds her stickers to Telegram. On a phone with WhatsApp, this page in the LangX app has one for WhatsApp too. In LangX, every one works in every chat.',
-      aOtherAppsChats: 'Not from the app yet. In LangX, every one works in every chat.',
+        'The button above adds her stickers to Telegram. On a phone with WhatsApp, this page in the Tarseen app has one for WhatsApp too. In Tarseen, every one works in every chat.',
+      aOtherAppsChats: 'Not from the app yet. In Tarseen, every one works in every chat.',
     },
     /**
      * The strip of her days on the streak page, and the cover tiles it shares
@@ -5269,7 +5269,7 @@ export const en = {
     strip: {
       title: 'Venus’s videos',
       seeAll: 'See all',
-      linkBody: 'LangX’s cat, and what she does for your streak',
+      linkBody: 'Tarseen’s cat, and what she does for your streak',
       today: 'Today',
       day: 'Day {day}',
       todayNew: 'Today’s video, day {day}, not watched yet',

@@ -11,8 +11,8 @@ import { Linking, Platform } from 'react-native'
  */
 export const STORE_URL = Platform.select({
   ios: 'https://apps.apple.com/app/id6474187141',
-  android: 'market://details?id=tech.newchapter.languageXchange',
-  default: 'https://langx.io',
+  android: 'market://details?id=com.alhaq.tarseen',
+  default: 'https://tarseen.alhaq.uk',
 })
 
 export async function openStoreListing(): Promise<void> {

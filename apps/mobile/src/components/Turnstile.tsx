@@ -21,7 +21,7 @@ export interface TurnstileProps {
  * honest answer: the widget then reports the same hostname from either client.
  * Nothing is fetched from it; the HTML below is the whole page.
  */
-const BASE_URL = 'https://app.langx.io'
+const BASE_URL = 'https://tarseen.alhaq.uk'
 
 /** Turnstile's own box, which is what the WebView has to fit when it shows. */
 const WIDGET_HEIGHT = 70

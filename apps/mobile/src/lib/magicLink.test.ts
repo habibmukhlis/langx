@@ -3,11 +3,11 @@ import { appLinkForToken, appLinkForVerifyToken, MAGIC_LINK_FAILED_PATH } from '
 
 describe('appLinkForToken', () => {
   it('opens the app rather than a browser', () => {
-    expect(appLinkForToken('abc')).toBe('langx://magic-link?token=abc')
+    expect(appLinkForToken('abc')).toBe('tarseen://magic-link?token=abc')
   })
 
   it('escapes a token that is not plain characters', () => {
-    expect(appLinkForToken('a b&c')).toBe('langx://magic-link?token=a%20b%26c')
+    expect(appLinkForToken('a b&c')).toBe('tarseen://magic-link?token=a%20b%26c')
   })
 })
 
@@ -21,10 +21,10 @@ describe('MAGIC_LINK_FAILED_PATH', () => {
 
 describe('appLinkForVerifyToken', () => {
   it('opens the app rather than a browser', () => {
-    expect(appLinkForVerifyToken('abc')).toBe('langx://verify-email?token=abc')
+    expect(appLinkForVerifyToken('abc')).toBe('tarseen://verify-email?token=abc')
   })
 
   it('escapes a token that is not plain characters', () => {
-    expect(appLinkForVerifyToken('a b&c')).toBe('langx://verify-email?token=a%20b%26c')
+    expect(appLinkForVerifyToken('a b&c')).toBe('tarseen://verify-email?token=a%20b%26c')
   })
 })

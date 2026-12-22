@@ -86,7 +86,7 @@ export const tr: Localized<EnMessages> = {
     proTitle: 'Pro ile daha ileri git',
     proButton: 'Pro’nun kattıklarını gör',
     inviteTitle: 'Bir arkadaşınla öğren',
-    guestTitle: 'LangX’i kendine göre kur',
+    guestTitle: 'Tarseen’i kendine göre kur',
     guestBody:
       'Bir hesapla insanlara yazabilir, serini sürdürebilir ve öğrendiklerini Echo’ya kaydedebilirsin.',
     streakRow: {
@@ -125,7 +125,7 @@ export const tr: Localized<EnMessages> = {
     sourceCamera: 'Fotoğraf çek',
     sourceLibrary: 'Galeriden seç',
     cameraTitle: 'Kamera',
-    cameraPermission: 'LangX kameranı kullanmak için izin istiyor.',
+    cameraPermission: 'Tarseen kameranı kullanmak için izin istiyor.',
   },
   avatar: {
     default: {
@@ -155,7 +155,7 @@ export const tr: Localized<EnMessages> = {
     saved: 'Kaydedildi',
     saveFailed: 'Kaydedilemedi',
     saveDenied:
-      'Kaydetmek için LangX’in fotoğraf ve video ekleme iznine ihtiyacı var. Bu izni Ayarlar’dan verebilirsin.',
+      'Kaydetmek için Tarseen’in fotoğraf ve video ekleme iznine ihtiyacı var. Bu izni Ayarlar’dan verebilirsin.',
   },
   viewOnce: {
     modeHeading: 'Karşı taraf nasıl görsün',
@@ -195,8 +195,8 @@ export const tr: Localized<EnMessages> = {
     openFailed: 'Açılamadı. Tekrar dene.',
     onlyRecipient: 'Bunu yalnızca gönderdiğin kişi açabilir.',
     report: 'Şikâyet et',
-    cameraPermission: 'LangX’in kamerayı kullanmak için izne ihtiyacı var.',
-    microphonePermission: 'Sesli video kaydetmek için LangX’in mikrofona ihtiyacı var.',
+    cameraPermission: 'Tarseen’in kamerayı kullanmak için izne ihtiyacı var.',
+    microphonePermission: 'Sesli video kaydetmek için Tarseen’in mikrofona ihtiyacı var.',
     cameraUnavailable:
       'Kamera burada kullanılamıyor. Bunun yerine galeriden bir fotoğraf ya da video seç.',
     captureFailed: 'Çekilemedi. Tekrar dene.',
@@ -323,7 +323,7 @@ export const tr: Localized<EnMessages> = {
       'Sana özel dillerine göre eşleştirir, Aktif az önce buradan ayrılanları gösterir, Yakındakiler konumunu paylaştığında çalışır, Yeni ise en son katılanları gösterir.',
     discoverCardTitle: 'Buradan başla',
     discoverCardBody:
-      'Profilini okumak için birine dokun. LangX’teki neredeyse her değişim önce selam vermekle başlıyor.',
+      'Profilini okumak için birine dokun. Tarseen’teki neredeyse her değişim önce selam vermekle başlıyor.',
     tabChatsTitle: 'Cevaplar buraya düşer',
     tabChatsBody: 'Başlattığın her sohbet burada; senden yanıt bekleyenler kendi sekmesinde durur.',
     tabEchoTitle: 'Echo',
@@ -734,12 +734,12 @@ export const tr: Localized<EnMessages> = {
 
   location: {
     useMyLocation: 'Konumumu kullan',
-    deniedTitle: 'LangX için konum kapalı',
+    deniedTitle: 'Tarseen için konum kapalı',
     openSettings: 'Ayarları aç',
     failedTitle: 'Konum okunamadı',
     noCountry: 'Bunun hangi ülke olduğunu anlayamadık.',
     countryUpdated: 'Ülke güncellendi.',
-    denied: 'Bunun için LangX’in konum iznine ihtiyacı var. İzni cihaz ayarlarından verebilirsin.',
+    denied: 'Bunun için Tarseen’in konum iznine ihtiyacı var. İzni cihaz ayarlarından verebilirsin.',
     disabled: 'Bu cihazda konum servisleri kapalı.',
     unavailable: 'Şu anda konum alınamadı. Birazdan tekrar dene.',
     unavailableTitle: 'Konum alınamadı',
@@ -749,29 +749,29 @@ export const tr: Localized<EnMessages> = {
       rowBody: 'Nasıl açılır ve telefonun artık sormuyorsa ne yapmalı.',
       grantedTitle: 'Konum açık',
       grantedBody:
-        'LangX, sen kullanırken kabaca nerede olduğunu okuyabiliyor. Bunu istediğin an cihaz ayarlarından geri alabilirsin.',
-      askableTitle: 'LangX’in konumuna ihtiyacı var',
+        'Tarseen, sen kullanırken kabaca nerede olduğunu okuyabiliyor. Bunu istediğin an cihaz ayarlarından geri alabilirsin.',
+      askableTitle: 'Tarseen’in konumuna ihtiyacı var',
       askableBody:
         'Yakındakiler, insanları kabaca ne kadar uzakta olduklarına göre sıralıyor. Kesin konum saklanmıyor ve kimse yaklaşık bir mesafeden fazlasını görmüyor.',
       allow: 'Konuma izin ver',
       blockedTitle: 'Cihazın bir daha sormayacak',
       blockedBody:
-        'LangX için konum reddedilmiş, bu yüzden uygulama artık izin penceresini açamıyor. İzni cihaz ayarlarından yine de verebilirsin.',
+        'Tarseen için konum reddedilmiş, bu yüzden uygulama artık izin penceresini açamıyor. İzni cihaz ayarlarından yine de verebilirsin.',
       iosStep1: 'Ayarlar’ı aç',
-      iosStep2: 'Listede LangX’i bul',
+      iosStep2: 'Listede Tarseen’i bul',
       iosStep3: 'Konum’a dokun ve “Uygulamayı Kullanırken”i seç',
       androidStep1: 'Ayarlar’ı aç',
-      androidStep2: 'Uygulamalar → LangX yolunu izle',
+      androidStep2: 'Uygulamalar → Tarseen yolunu izle',
       androidStep3: 'İzinler → Konum’a dokun',
       androidStep4: '“Yalnızca uygulamayı kullanırken izin ver”i seç',
       servicesOffTitle: 'Bu cihazda konum kapalı',
       servicesOffBodyIos:
-        'LangX’in izni var ama telefonun tamamında Konum Servisleri kapalı. Ayarlar → Gizlilik ve Güvenlik → Konum Servisleri yolundan aç.',
+        'Tarseen’in izni var ama telefonun tamamında Konum Servisleri kapalı. Ayarlar → Gizlilik ve Güvenlik → Konum Servisleri yolundan aç.',
       servicesOffBodyAndroid:
-        'LangX’in izni var ama cihazın tamamında konum kapalı. Ayarlar → Konum yolundan aç.',
+        'Tarseen’in izni var ama cihazın tamamında konum kapalı. Ayarlar → Konum yolundan aç.',
       webTitle: 'Buna tarayıcın karar veriyor',
       webBody:
-        'Burada konum izni LangX’e değil tarayıcıya ait. Adres çubuğundaki konum simgesine bak ya da bu sitenin ayarlarından konuma izin ver.',
+        'Burada konum izni Tarseen’e değil tarayıcıya ait. Adres çubuğundaki konum simgesine bak ya da bu sitenin ayarlarından konuma izin ver.',
       howTo: 'Nasıl açılır',
     },
   },
@@ -779,7 +779,7 @@ export const tr: Localized<EnMessages> = {
   suspended: {
     title: 'Hesabın askıya alındı',
     untilBody:
-      'Hesabınla ilgili bir bildirim bir kişi tarafından incelendi. {until} tarihine kadar LangX’i kullanamazsın; profilin Keşfet’te ve aramada görünmez.',
+      'Hesabınla ilgili bir bildirim bir kişi tarafından incelendi. {until} tarihine kadar Tarseen’i kullanamazsın; profilin Keşfet’te ve aramada görünmez.',
     permanentBody:
       'Hesabınla ilgili bir bildirim bir kişi tarafından incelendi ve hesabın kalıcı olarak askıya alındı. Profilin Keşfet’te ve aramada görünmez.',
     reasonLabel: 'Gerekçe',
@@ -810,18 +810,18 @@ export const tr: Localized<EnMessages> = {
 
   gate: {
     maintenanceTitle: 'Birazdan döneriz',
-    maintenanceBody: 'Bir işi bitirene kadar LangX kısa süreliğine kapalı.',
+    maintenanceBody: 'Bir işi bitirene kadar Tarseen kısa süreliğine kapalı.',
     maintenanceUntil: '{message}\n\nBeklenen dönüş: {until}',
     updateTitle: 'Devam etmek için güncelle',
     updateBody:
-      'LangX’in bu sürümü artık desteklenmiyor. Kullanmaya devam etmek için en yenisine geç.',
+      'Tarseen’in bu sürümü artık desteklenmiyor. Kullanmaya devam etmek için en yenisine geç.',
   },
 
   update: {
     downloaded: 'Yeni sürüm hazır.',
     restart: 'Şimdi yeniden başlat',
     bannerTitle: 'Yeni sürüm çıktı',
-    bannerBody: 'LangX’in en yenisi için güncelle.',
+    bannerBody: 'Tarseen’in en yenisi için güncelle.',
     dismiss: 'Kapat',
   },
 
@@ -882,8 +882,8 @@ export const tr: Localized<EnMessages> = {
     haveAccount: 'Zaten hesabın var mı? ',
     createAccount: 'Hesabını oluştur',
     minimumAge: {
-      one: 'LangX’i kullanmak için {count} yaşından büyük olmalısın.',
-      other: 'LangX’i kullanmak için {count} yaşından büyük olmalısın.',
+      one: 'Tarseen’i kullanmak için {count} yaşından büyük olmalısın.',
+      other: 'Tarseen’i kullanmak için {count} yaşından büyük olmalısın.',
     },
     acceptTerms: 'Okudum ve kabul ediyorum:',
     acceptTermsAnd: ' ve ',
@@ -917,10 +917,10 @@ export const tr: Localized<EnMessages> = {
       other:
         'Bu giriş bağlantısı kullanılmış ya da süresi dolmuş. Yenisini iste ve {count} dakika içinde dokun.',
     },
-    openLinkTitle: 'LangX’e gir',
+    openLinkTitle: 'Tarseen’e gir',
     openLinkBody: 'Bir giriş bağlantısı açtın. Bu cihazda girişi bitirmek için düğmeye dokun.',
     openLinkButton: 'Giriş yap',
-    openInApp: 'LangX uygulamasında aç',
+    openInApp: 'Tarseen uygulamasında aç',
     verifyLinkTitle: 'E-postanı doğrula',
     verifyLinkBody:
       'Bir doğrulama bağlantısı açtın. Hesabını bu cihazda tamamlamak için düğmeye dokun.',
@@ -965,8 +965,8 @@ export const tr: Localized<EnMessages> = {
     nameFromSignUp: 'Kayıt olurken verdiğin ad. İstersen değiştir.',
     aboutYouOptional: 'Senin hakkında (isteğe bağlı)',
     tooYoung: {
-      one: 'LangX {count} yaş ve üzeri içindir.',
-      other: 'LangX {count} yaş ve üzeri içindir.',
+      one: 'Tarseen {count} yaş ve üzeri içindir.',
+      other: 'Tarseen {count} yaş ve üzeri içindir.',
     },
     photo: {
       picker: { title: 'Ya da başka bir çizilmiş yüz seç', keep: 'Bu yüzle devam et' },
@@ -976,7 +976,7 @@ export const tr: Localized<EnMessages> = {
       'Sana bir yüz çizdik. Gerçek bir fotoğraf, merhaba deme ihtimalini çok artırıyor — biyografi de isteğe bağlı.',
     drawnFace: 'Senin için çizildi. Bir fotoğraf gelene kadar kalır.',
     photoUnavailable: 'Fotoğraflara erişilemiyor',
-    photoPermission: 'Resim koyabilmek için LangX’in fotoğraflarına erişmesi gerekiyor.',
+    photoPermission: 'Resim koyabilmek için Tarseen’in fotoğraflarına erişmesi gerekiyor.',
     photoUploadFailed: 'Bu resim yüklenemedi. Tekrar deneyebilir ya da geçebilirsin.',
     addPhoto: 'Fotoğraf ekle',
     changePhoto: 'Fotoğrafı değiştir',
@@ -988,11 +988,11 @@ export const tr: Localized<EnMessages> = {
     handleTitle: 'Bir kullanıcı adı seç',
     handlePlaceholder: 'alex',
     handleReserved: '@{handle} senin için ayrıldı',
-    handleReservedBody: 'Eski LangX’teki kullanıcı adın. Bir kereliğine geri alabilirsin.',
+    handleReservedBody: 'Eski Tarseen’teki kullanıcı adın. Bir kereliğine geri alabilirsin.',
     handleAvailable: '@{handle} müsait ✓',
     handleTaken: '@{handle} alınmış',
     handleCheckFailed: 'Bu kullanıcı adı kontrol edilemedi. Tekrar denemek için dokun.',
-    startUsing: 'LangX’i kullanmaya başla',
+    startUsing: 'Tarseen’i kullanmaya başla',
     profileFailed: 'Profilin oluşturulamadı. Tekrar dene.',
     doneTitle: 'Aramıza hoş geldin',
     doneHandle: '@{handle} artık senin.',
@@ -1014,14 +1014,14 @@ export const tr: Localized<EnMessages> = {
   welcomeBack: {
     restoringTitle: 'Profilin geri getiriliyor',
     restoringBody:
-      'LangX hesabın geri geliyor — dillerin, fotoğrafların ve serin. Bu biraz sürebilir; lütfen bu ekranda kal.',
+      'Tarseen hesabın geri geliyor — dillerin, fotoğrafların ve serin. Bu biraz sürebilir; lütfen bu ekranda kal.',
     startExploring: 'Keşfetmeye başla',
     title: 'Tekrar hoş geldin',
     subtitle: 'Seninle birlikte gelenler.',
     handleTitle: '@{handle}',
     handleBody: 'Kullanıcı adın yine senin — kimse alamadı.',
     handleBodyChoose:
-      'Bu adı sana eski LangX verdi. Kimse alamaz — ama istersen kendi adını seçebilirsin.',
+      'Bu adı sana eski Tarseen verdi. Kimse alamaz — ama istersen kendi adını seçebilirsin.',
     handleChoose: 'Kendi adımı seçeyim',
     conversations: { one: '{count} sohbet geri geldi', other: '{count} sohbet geri geldi' },
     conversationsBody: 'Karşı tarafın da döndüğü sohbetler. Kalanlar, onlar da dönerse gelir.',
@@ -1072,34 +1072,34 @@ export const tr: Localized<EnMessages> = {
     primingBody:
       'Biri sana mesaj attığında, serin kopmak üzereyse saat {hour}:00’da bir dürtme ve günde bir kez profiline kaç kişinin baktığı.',
     notNow: 'Şimdi değil',
-    microphonePermission: 'Sesli mesaj kaydetmek için LangX’in mikrofon iznine ihtiyacı var.',
+    microphonePermission: 'Sesli mesaj kaydetmek için Tarseen’in mikrofon iznine ihtiyacı var.',
     guide: {
       title: 'Bildirim izni',
       rowTitle: 'Bildirim izni',
       rowBody: 'Bildirimler nasıl açılır ve telefonun artık sormuyorsa ne yapmalı.',
       grantedTitle: 'Bildirimler açık',
       grantedBody:
-        'Bu telefon LangX’ten bildirim alabiliyor. Hangilerini alacağın bir önceki ekrandaki liste; izni istediğin an cihaz ayarlarından geri alabilirsin.',
-      askableTitle: 'LangX sana henüz bildirim gönderemiyor',
+        'Bu telefon Tarseen’ten bildirim alabiliyor. Hangilerini alacağın bir önceki ekrandaki liste; izni istediğin an cihaz ayarlarından geri alabilirsin.',
+      askableTitle: 'Tarseen sana henüz bildirim gönderemiyor',
       askableBody:
         'Bir mesaj geldiğinde, serin kopmak üzereyse akşam bir hatırlatma, ve günde bir kez profiline kaç kişinin baktığı. Sen sohbeti okurken hiçbir şey gönderilmiyor.',
       allow: 'Bildirimlere izin ver',
       blockedTitle: 'Cihazın bir daha sormayacak',
       blockedBody:
-        'LangX için bildirimler reddedilmiş, bu yüzden uygulama artık izin penceresini açamıyor. Bildirimleri cihaz ayarlarından yine de açabilirsin.',
+        'Tarseen için bildirimler reddedilmiş, bu yüzden uygulama artık izin penceresini açamıyor. Bildirimleri cihaz ayarlarından yine de açabilirsin.',
       iosStep1: 'Ayarlar’ı aç',
-      iosStep2: 'Listede LangX’i bul',
+      iosStep2: 'Listede Tarseen’i bul',
       iosStep3: 'Bildirimler’e dokun ve “Bildirimlere İzin Ver”i aç',
       androidStep1: 'Ayarlar’ı aç',
-      androidStep2: 'Uygulamalar → LangX yolunu izle',
+      androidStep2: 'Uygulamalar → Tarseen yolunu izle',
       androidStep3: 'Bildirimler’e dokun',
-      androidStep4: '“Tüm LangX bildirimleri”ni aç',
+      androidStep4: '“Tüm Tarseen bildirimleri”ni aç',
       silencedTitle: 'Bu telefonda susturulmuş',
       silencedBody:
-        'Cihazın bildirimlere izin veriyor ama LangX içinde bu telefon için kapalılar. Bir üstteki ekrandan “Bu telefonda bildirimler”i geri aç — diğer cihazların her iki durumda da etkilenmiyor.',
+        'Cihazın bildirimlere izin veriyor ama Tarseen içinde bu telefon için kapalılar. Bir üstteki ekrandan “Bu telefonda bildirimler”i geri aç — diğer cihazların her iki durumda da etkilenmiyor.',
       webTitle: 'Tarayıcıda push yok',
       webBody:
-        'Bildirimler sana iPhone ya da Android’deki LangX uygulamasından ulaşıyor. Bu sayfada açılacak bir şey yok.',
+        'Bildirimler sana iPhone ya da Android’deki Tarseen uygulamasından ulaşıyor. Bu sayfada açılacak bir şey yok.',
       openSettings: 'Ayarları aç',
     },
   },
@@ -1174,8 +1174,8 @@ export const tr: Localized<EnMessages> = {
       other: 'Bugün kalan yeni sohbet: {count}/{total}',
     },
     chatsLeftNote: 'Yanıtlar hiç sayılmaz.',
-    newOnLangx: 'LangX’te yeni',
-    helloNewcomer: '{name} kişisine merhaba de — LangX’te yeni',
+    newOnLangx: 'Tarseen’te yeni',
+    helloNewcomer: '{name} kişisine merhaba de — Tarseen’te yeni',
     repliesWithinDay: 'Genellikle bir gün içinde yanıt verir',
     changeFilters: 'Filtreleri değiştir',
   },
@@ -1332,12 +1332,12 @@ export const tr: Localized<EnMessages> = {
     meetingDeclined: 'Reddedildi',
     meetingCancelled: 'Geri çekildi',
     meetingAddToCalendar: 'Takvime ekle',
-    meetingSummary: '{name} ile LangX',
+    meetingSummary: '{name} ile Tarseen',
     meetingCalendarFailed: 'Bu, buradan takvime eklenemedi.',
     meetingCalendarAdded: 'Takvimine eklendi',
     meetingCalendarPermissionTitle: 'Takvim erişimi',
     meetingCalendarPermission:
-      'LangX’in görüşmeyi ekleyebilmesi için izin gerekiyor. Ayarlar’dan açabilirsin.',
+      'Tarseen’in görüşmeyi ekleyebilmesi için izin gerekiyor. Ayarlar’dan açabilirsin.',
     meetingCalendarNone: 'Bu cihazda ekleyebileceğim bir takvim yok.',
     meetingYourTime: 'Senin saatinle {time}',
     meetingTheirTime: 'Onun saatiyle {time}',
@@ -1401,8 +1401,8 @@ export const tr: Localized<EnMessages> = {
     rewardBothAmount: { one: 'ikinize de +{count}', other: 'ikinize de +{count}' },
     rewardStreak: { one: '{count} günlük seri', other: '{count} günlük seri' },
     celebrateStreakBody: {
-      one: 'LangX’te {count} gün üst üste pratik yaptın.',
-      other: 'LangX’te {count} gün üst üste pratik yaptın.',
+      one: 'Tarseen’te {count} gün üst üste pratik yaptın.',
+      other: 'Tarseen’te {count} gün üst üste pratik yaptın.',
     },
     celebrateStreakNote: { one: 'jeton, bu seri için', other: 'jeton, bu seri için' },
     rewardAnnounceJoin: '{said}. {next}',
@@ -1449,7 +1449,7 @@ export const tr: Localized<EnMessages> = {
     attachmentFailed: 'Bu ek gönderilemedi. Tekrar dene.',
     photosTitle: 'Fotoğraflar',
     dropToAttach: 'Eklemek için bırak',
-    photosPermission: 'LangX’in fotoğraf kitaplığını açmak için izne ihtiyacı var.',
+    photosPermission: 'Tarseen’in fotoğraf kitaplığını açmak için izne ihtiyacı var.',
     microphoneTitle: 'Mikrofon',
     translationUnavailable: 'Çeviri kullanılamıyor',
     translationQuota: 'Bugünkü çeviri sınırına ulaştın. Pro ile sınırsız çeviri yapabilirsin.',
@@ -1462,7 +1462,7 @@ export const tr: Localized<EnMessages> = {
     wordTranslationFailed: 'Bu kelime şu anda çevrilemedi.',
     wordSeePlans: 'Planlara bak',
     sayHello: '{name} adlı kişiye merhaba de…',
-    newcomerHelloFree: 'LangX’te yeni — bu selam yeni sohbet hakkından düşmez.',
+    newcomerHelloFree: 'Tarseen’te yeni — bu selam yeni sohbet hakkından düşmez.',
     topicsShuffle: 'Başka konular',
     topicChip: 'Sohbet başlatıcı: {topic}',
     topics: {
@@ -1646,7 +1646,7 @@ export const tr: Localized<EnMessages> = {
 
   moderation: {
     title: 'Moderasyon',
-    lead: 'Karar verebileceğin açık bildirimler. LangX ekibi her kararı, yazdığın gerekçeyle birlikte inceler.',
+    lead: 'Karar verebileceğin açık bildirimler. Tarseen ekibi her kararı, yazdığın gerekçeyle birlikte inceler.',
     empty: 'Şu an açık bildirim yok. Baktığın için teşekkürler.',
     aboutPost: 'Gönderi',
     aboutComment: 'Yorum',
@@ -1817,7 +1817,7 @@ export const tr: Localized<EnMessages> = {
     photoAttached: 'Fotoğraf eklendi',
     videoAttached: 'Video eklendi',
     voiceAttached: 'Ses kaydı eklendi',
-    photosPermission: 'LangX’in ekleyebilmek için fotoğraf ve videolarına erişmesi gerekiyor.',
+    photosPermission: 'Tarseen’in ekleyebilmek için fotoğraf ve videolarına erişmesi gerekiyor.',
     attachmentFailed: 'Ek yüklenemedi. Tekrar dene.',
     mediaQuota: 'Bugünkü ek sınırına ulaştın.',
     correctionsEmptyTitle: 'Henüz düzeltme yok',
@@ -1938,7 +1938,7 @@ export const tr: Localized<EnMessages> = {
     proSheetBody: '{name}, {plan} kullanıyor. {plan} ücretsiz plana şunları ekler:',
     modSheetTitle: 'Moderatör nedir?',
     modSheetBody:
-      '{name} bir moderatör — LangX’i nazik tutmaya yardım eden bir üye. Yaptıkları şunlar:',
+      '{name} bir moderatör — Tarseen’i nazik tutmaya yardım eden bir üye. Yaptıkları şunlar:',
     modSheetReportsTitle: 'Bildirimleri inceler',
     modSheetReportsBody: 'Üyelerin bildirdiklerini okur ve sonra ne olacağına karar verir.',
     modSheetSuspendTitle: 'Uyarır ve askıya alır',
@@ -1948,7 +1948,7 @@ export const tr: Localized<EnMessages> = {
     },
     modSheetHideTitle: 'Gönderi ve yorumları gizler',
     modSheetHideBody: 'Topluluk kurallarını çiğneyen her şeyi.',
-    modSheetReviewed: 'Bir moderatörün verdiği her karar LangX ekibi tarafından incelenir.',
+    modSheetReviewed: 'Bir moderatörün verdiği her karar Tarseen ekibi tarafından incelenir.',
     modSheetApply: 'Moderatör olmak ister misin?',
     modSheetRequirement: {
       one: 'Başvurmak için {count} günlük seri gerekir.',
@@ -2012,10 +2012,10 @@ export const tr: Localized<EnMessages> = {
     previewProfile: 'Profilimi önizle',
     previewProfileBody: 'Profilini başkalarının gördüğü gibi gör',
     shareProfile: 'Profilimi paylaş',
-    shareMessage: "LangX'te benimle dil pratiği yap: {url}",
+    shareMessage: "Tarseen'te benimle dil pratiği yap: {url}",
     badges: 'Rozetler',
     invite: 'Arkadaşını davet et',
-    inviteBody: 'Arkadaşın LangX’te gerçek bir sohbet edince jeton kazan',
+    inviteBody: 'Arkadaşın Tarseen’te gerçek bir sohbet edince jeton kazan',
     dayStreak: 'Günlük seri',
     followsTitle: 'Takipçiler ve takip edilenler',
     hiddenFromOthers: 'Başkalarından gizli',
@@ -2042,10 +2042,10 @@ export const tr: Localized<EnMessages> = {
     firstWeekFoot: 'Serin, sayıların ve rozetlerin başladıkça burada görünür.',
   },
   howItWorks: {
-    title: 'LangX nasıl çalışır',
+    title: 'Tarseen nasıl çalışır',
     featuresSection: 'Öğrenme özellikleri',
     gotIt: 'Tamam',
-    whatTitle: 'LangX nedir',
+    whatTitle: 'Tarseen nedir',
     whatBody:
       'Bir dili, onu konuşan insanlarla pratik ettiğin bir yer. Eşleştiğin herkesin ana dili senin öğrendiğin bir dil ve o da senin konuştuğun bir dili öğreniyor — sen kendi dilini öğretirsin, o kendininkini, ikiniz de ilerlersiniz.',
     whatBody2:
@@ -2059,10 +2059,10 @@ export const tr: Localized<EnMessages> = {
     helpPatient: 'Sabırlı ol. Sen de öğreniyorsun.',
     rulesTitle: 'Kabul edilemez davranışlar',
     rulesLead:
-      'LangX dil pratiği içindir. Bunlardan herhangi biri bir hesabın askıya alınmasına ya da kalıcı olarak kaldırılmasına yol açabilir.',
+      'Tarseen dil pratiği içindir. Bunlardan herhangi biri bir hesabın askıya alınmasına ya da kalıcı olarak kaldırılmasına yol açabilir.',
     rulesHarassment: 'Taciz ya da biri yanıt vermeyi bıraktıktan sonra ısrar etmek',
     rulesHate: 'Nefret söylemi ve hakaret',
-    rulesSexual: 'Cinsel içerik ve istenmeyen yakınlaşma — LangX bir flört uygulaması değil',
+    rulesSexual: 'Cinsel içerik ve istenmeyen yakınlaşma — Tarseen bir flört uygulaması değil',
     rulesMinors: 'Reşit olmayan birini cinselleştiren her şey',
     rulesImpersonation: 'Başkası gibi davranmak ya da yaşın hakkında yalan söylemek',
     rulesPrivate: 'Başkasının özel bilgilerini paylaşmak',
@@ -2092,7 +2092,7 @@ export const tr: Localized<EnMessages> = {
       'Bir fotoğraf, video ya da cümle paylaş. Yardım mı istiyorsun? Düzeltme gerekli ya da Telaffuz gerekli seçeneğini işaretle, anadili olan biri yanıtlasın. Sonra sen de başkası için aynısını yap.',
     streakTitle: 'Seriler ve jetonlar',
     streakBody:
-      'LangX’i her gün açmak serini ayakta tutar. Konuşmak ve öğretmek jeton kazandırır; bunları seri dondurmaya ya da profilin için yeni bir görünüme harcayabilirsin.',
+      'Tarseen’i her gün açmak serini ayakta tutar. Konuşmak ve öğretmek jeton kazandırır; bunları seri dondurmaya ya da profilin için yeni bir görünüme harcayabilirsin.',
     discoverTitle: 'Partner bul',
     discoverBody:
       'Keşfet’teki herkes senin öğrendiğin bir dili konuşuyor ve senin konuştuğun bir dili öğreniyor. Sana özel dillerine göre eşleşir, Aktif az önce buralarda olanları gösterir, Yakındakiler konumunu paylaştığında çalışır, Yeni ise en son katılanları gösterir. Bir profil aç ve merhaba de — buradaki neredeyse her değişim böyle başlar.',
@@ -2241,7 +2241,7 @@ export const tr: Localized<EnMessages> = {
   },
   kitchen: {
     title: 'Mutfağımız',
-    intro: 'LangX burada pişiyor, pişirenler de burada.',
+    intro: 'Tarseen burada pişiyor, pişirenler de burada.',
     dataCredit: 'Yer adları GeoNames’ten, CC BY 4.0 lisansıyla.',
     footer: 'Açık kaynak; kullananlar yapıyor.',
     contributors: 'Katkıda bulunanlar',
@@ -2252,7 +2252,7 @@ export const tr: Localized<EnMessages> = {
     patron: 'Patron ol',
     sponsor: 'GitHub’da sponsor ol',
     followX: 'X’te bizi takip et',
-    token: 'LangX Token',
+    token: 'Tarseen Token',
     tokenWebsite: 'Jeton sitesi',
     litepaper: 'Litepaper',
     about: 'Hakkımızda',
@@ -2272,7 +2272,7 @@ export const tr: Localized<EnMessages> = {
   transparency: {
     page: {
       title: 'Şeffaflık',
-      tagline: 'LangX açıkta yapılıyor: kod herkese açık, rakamlar da öyle.',
+      tagline: 'Tarseen açıkta yapılıyor: kod herkese açık, rakamlar da öyle.',
       factOpenSource: 'Açık kaynak',
       factOpenNumbers: 'Açık rakamlar',
       factTotals: 'Yalnızca toplamlar',
@@ -2287,8 +2287,8 @@ export const tr: Localized<EnMessages> = {
       contribute: 'Katkıda bulun',
       numbersTitle: 'Rakamlar',
       numbersIntro: {
-        one: 'LangX’in kendi veritabanından, en fazla {count} dakikada bir sayılır.',
-        other: 'LangX’in kendi veritabanından, en fazla {count} dakikada bir sayılır.',
+        one: 'Tarseen’in kendi veritabanından, en fazla {count} dakikada bir sayılır.',
+        other: 'Tarseen’in kendi veritabanından, en fazla {count} dakikada bir sayılır.',
       },
       totalA11y: '{label}: {amount}. {hint}',
       members: 'Üyeler',
@@ -2331,8 +2331,8 @@ export const tr: Localized<EnMessages> = {
       active: 'Serisi süren',
       activeBody: 'Serisi henüz bitmemiş üyeler — yalnızca bugün gelenler değil.',
       activeValue: { one: '{amount} üye', other: '{amount} üye' },
-      venusBody: 'LangX’in kedisinin seri günlerin için kısa bir videosu var.',
-      venusBodySoon: 'LangX’in kedisi seri günlerin için kısa videolar hazırlıyor.',
+      venusBody: 'Tarseen’in kedisinin seri günlerin için kısa bir videosu var.',
+      venusBodySoon: 'Tarseen’in kedisi seri günlerin için kısa videolar hazırlıyor.',
       trustTitle: 'Verilerin ve güvenliğin',
       auditTitle: 'Kurallar kodda yazılı',
       auditBody:
@@ -2348,17 +2348,17 @@ export const tr: Localized<EnMessages> = {
       securityTitle: 'Bir açık mı buldun?',
       securityBody: 'Herkese açık bir issue yerine gizlice bildir. Bir hafta içinde dönüş alırsın.',
       securityLink: 'Güvenlik politikası',
-      supportTitle: 'LangX’i destekle',
-      rateTitle: 'LangX’i puanla ve yorumla',
+      supportTitle: 'Tarseen’i destekle',
+      rateTitle: 'Tarseen’i puanla ve yorumla',
       rateBody: 'Vereceğin puan ve birkaç cümle, başkalarının bizi bulmasına yardım eder.',
       rateAction: 'Puanla',
       proTitle: 'Pro’ya geç',
-      proBody: 'Sunucuların parasını ödeyen ve LangX’i ayakta tutan Pro.',
+      proBody: 'Sunucuların parasını ödeyen ve Tarseen’i ayakta tutan Pro.',
       proTitleMember: 'Pro’dasın',
-      proBodyMember: 'Teşekkürler. Sunucuların parasını ödeyen ve LangX’i ayakta tutan Pro.',
+      proBodyMember: 'Teşekkürler. Sunucuların parasını ödeyen ve Tarseen’i ayakta tutan Pro.',
       qReal: 'Rakamlar gerçek mi?',
       aReal:
-        'Evet. LangX’in kendi veritabanından, herkesin okuyabildiği bir kodla sayılıyorlar — bu sayfayı yanıtlayan kodun ta kendisiyle. Kimse elle girmiyor ve hiçbiri yuvarlanmıyor.',
+        'Evet. Tarseen’in kendi veritabanından, herkesin okuyabildiği bir kodla sayılıyorlar — bu sayfayı yanıtlayan kodun ta kendisiyle. Kimse elle girmiyor ve hiçbiri yuvarlanmıyor.',
       qRevenue: 'Neden burada gelir yok?',
       aRevenue:
         'Çünkü yayımlanan bir rakam geri alınamaz. Gelir, abonelikler, dönüşüm, elde tutma ve üyelerin nereden geldiği, planlarımızı soran herkese verirdi; bu yüzden bu sayfada hiçbir zaman yer almazlar.',
@@ -2374,14 +2374,14 @@ export const tr: Localized<EnMessages> = {
       qMine: 'Verilerim bu sayfada mı?',
       aMine:
         'Yalnızca toplamların içinde. Üyelerden birisin ve eklediğin her dilde bir kişi olarak sayılırsın, ama sayfada isim, profil ya da mesaj yok ve en küçük grubu koca bir dil — üzerindeki hiçbir şey sana kadar daraltılamaz.',
-      qOpen: 'LangX gerçekten açık kaynak mı?',
+      qOpen: 'Tarseen gerçekten açık kaynak mı?',
       aOpen:
         'Evet. Uygulama, sunucu ve bu sayfanın arkasındaki kod, BSD-3 lisansıyla tek bir herkese açık depoda: lisans notu yanında kaldığı sürece herkes okuyabilir, kendi kopyasını çalıştırabilir ve üzerine inşa edebilir.',
       qSafe: 'Kod herkese açıksa güvenli mi?',
       aSafe:
         'Açık kod zayıf nokta değil, çünkü hiçbir şey onun gizli kalmasına dayanmıyor. Her limit ve her izin sunucuda denetlenir; nasıl çalıştığını bilmek kimseye onları aşma imkânı vermez ve kodda hiçbir zaman şifre ya da anahtar bulunmaz.',
       qE2E: 'Mesajlarım uçtan uca şifreli mi?',
-      aE2E: 'Hayır. Mesajlar LangX’in sunucularında LangX’in okuyabileceği biçimde tutulur: bir sohbet şikâyet edildiğinde moderatörler oraya varan mesajları okur. Onları koruyan şey şu: bir sohbeti yalnızca içindeki iki kişi açabilir — sunucu bunu her istekte ve her canlı güncellemede, bir engellemeden sonra da yeniden denetler — ve uygulamayla sunucu arasındaki her şey HTTPS üzerinden gider.',
+      aE2E: 'Hayır. Mesajlar Tarseen’in sunucularında Tarseen’in okuyabileceği biçimde tutulur: bir sohbet şikâyet edildiğinde moderatörler oraya varan mesajları okur. Onları koruyan şey şu: bir sohbeti yalnızca içindeki iki kişi açabilir — sunucu bunu her istekte ve her canlı güncellemede, bir engellemeden sonra da yeniden denetler — ve uygulamayla sunucu arasındaki her şey HTTPS üzerinden gider.',
       qExport: 'Verilerimi dışa aktarabilir ya da silebilir miyim?',
       aExport: {
         one: 'Evet, ikisini de, {settings} › {account} altında. {exportData}, uygulamanın senin hakkında tuttuğu her şeyi tek bir dosyada verir. {deleteAccount}, onayladığın anda hesabını gizler ve {count} gün sonra tamamen siler; o süre dolmadan tekrar giriş yaparsan iptal olur. Gönderdiğin mesajlar karşı tarafın sohbetinde, metinleri silinmiş olarak kalır.',
@@ -2390,10 +2390,10 @@ export const tr: Localized<EnMessages> = {
       },
       qContribute: 'Nasıl katkıda bulunurum?',
       aContribute:
-        'Yukarıdaki “{contribute}” ile başla: LangX’i kendi bilgisayarında nasıl çalıştıracağını ve bir değişikliğin gönderilmeden önce neye ihtiyacı olduğunu anlatıyor. “{issues}” açık olanları listeler.',
-      qSupport: 'LangX’i nasıl desteklerim?',
+        'Yukarıdaki “{contribute}” ile başla: Tarseen’i kendi bilgisayarında nasıl çalıştıracağını ve bir değişikliğin gönderilmeden önce neye ihtiyacı olduğunu anlatıyor. “{issues}” açık olanları listeler.',
+      qSupport: 'Tarseen’i nasıl desteklerim?',
       aSupport:
-        'En çok Pro’ya geçmek yardımcı olur: sunucuların parasını ödeyen ve LangX’i ayakta tutan abonelik. Ayrıca GitHub’da sponsor olabilir, patron olabilir ya da Discord’da aramıza katılabilirsin — bağlantılar yukarıda.',
+        'En çok Pro’ya geçmek yardımcı olur: sunucuların parasını ödeyen ve Tarseen’i ayakta tutan abonelik. Ayrıca GitHub’da sponsor olabilir, patron olabilir ya da Discord’da aramıza katılabilirsin — bağlantılar yukarıda.',
       qVulnerability: 'Bir güvenlik açığı buldum. Ne yapmalıyım?',
       aVulnerability:
         'Teşekkürler. Herkese açık bir issue yerine e-postayla gizlice bildir — adres yukarıdaki “{policy}” bağlantısında. Bir hafta içinde dönüş alırsın; kabul edilen bir bildirim bir sonraki güvenlik güncellemesinde düzeltilir.',
@@ -2448,7 +2448,7 @@ export const tr: Localized<EnMessages> = {
     rungToGo: { one: '{count} kaldı', other: '{count} kaldı' },
     rungProgress: { one: '{done}/{count} gün', other: '{done}/{count} gün' },
     noStreakTitle: 'Henüz serin yok',
-    noStreakBody: 'LangX’i açtığın ya da pratik yaptığın her gün sayılır. Bugün ilk gün olabilir.',
+    noStreakBody: 'Tarseen’i açtığın ya da pratik yaptığın her gün sayılır. Bugün ilk gün olabilir.',
     dayByDay: 'Gün gün',
     mapA11y: {
       one: 'Etkinlik haritası, son {count} gün',
@@ -2489,7 +2489,7 @@ export const tr: Localized<EnMessages> = {
     usernameTitle: 'Kullanıcı adını değiştir',
     usernameIntro: 'Şu an @{handle} sensin. Yerine istediğin kullanıcı adını seç.',
     usernameIntroV1:
-      'Eski LangX’e katıldığında sana @{handle} adını o verdi. Bunu sen seçmedin, şimdi seçebilirsin.',
+      'Eski Tarseen’e katıldığında sana @{handle} adını o verdi. Bunu sen seçmedin, şimdi seçebilirsin.',
     usernameHint: 'Harf, rakam ve alt çizgi. İnsanlar seni böyle bulur.',
     usernameEvery: {
       one: 'Bunu her {count} günde bir değiştirebilirsin. Eski kullanıcı adını taşıyan bağlantılar ve QR kodları, bir sonraki değişikliğe kadar çalışmaya devam eder.',
@@ -2499,7 +2499,7 @@ export const tr: Localized<EnMessages> = {
     usernameSave: 'Kullanıcı adını değiştir',
     usernameSaved: 'Artık @{handle} sensin.',
     usernameFailed: 'Kullanıcı adın değiştirilemedi. Tekrar dene.',
-    usernameReserved: '@{handle} eski LangX’teki başka bir hesaba ait.',
+    usernameReserved: '@{handle} eski Tarseen’teki başka bir hesaba ait.',
     usernameCooldown: 'Şu an @{handle} sensin. Yeniden değiştirebileceğin tarih: {date}.',
     usernameConfirmTitle: 'Kullanıcı adın değişsin mi?',
     usernameConfirmBody: {
@@ -2563,13 +2563,13 @@ export const tr: Localized<EnMessages> = {
     appIconSeePro: '{plan} planına bak',
     appIconNotNow: 'Şimdi değil',
     // The app's name under its icon, as the home screen prints it. Not translated.
-    appIconAppName: 'LangX',
+    appIconAppName: 'Tarseen',
     showWeekChart: 'Bu haftanın grafiğini göster',
     showWeekChartBody: 'Hangi günler mesaj ve düzeltme gönderdiğin, profilinde.',
     voiceCredits: 'Sesler ve lisanslar',
     moderators: 'Moderatörler',
     moderatorsBody:
-      "LangX'i güvende tutmaya yardım eden üyeler. LangX ekibi verdikleri her kararı inceler.",
+      "Tarseen'i güvende tutmaya yardım eden üyeler. Tarseen ekibi verdikleri her kararı inceler.",
     moderatorsEmpty: 'Henüz moderatör yok.',
     voiceCreditsBody:
       'Mesajlar açık kaynaklı ses modelleriyle okunuyor. Çoğu bizden bir şey istemiyor; aşağıdakiler ise kaydı yapanların anılması şartıyla lisanslı.',
@@ -2621,7 +2621,7 @@ export const tr: Localized<EnMessages> = {
     showIntro: 'Tanıtımı tekrar göster',
     showTour: 'Turu tekrar oynat',
     showTourBody: 'Keşfet ekranını adım adım bir kez daha gez.',
-    rateApp: 'LangX’i değerlendir',
+    rateApp: 'Tarseen’i değerlendir',
     exportData: 'Verilerimi dışa aktar',
     exportDataPreparing: 'Dosyan hazırlanıyor…',
     exportDataFailed: 'Verilerin dışa aktarılamadı',
@@ -2912,8 +2912,8 @@ export const tr: Localized<EnMessages> = {
     todayPeople: { one: 'kişi', other: 'kişi' },
     seeHistory: 'Geçmişini gör',
     page: {
-      title: 'LangX Token',
-      tagline: 'Konuşarak ve öğreterek kazandığın, LangX içinde harcadığın puanlar.',
+      title: 'Tarseen Token',
+      tagline: 'Konuşarak ve öğreterek kazandığın, Tarseen içinde harcadığın puanlar.',
       factPoints: 'Uygulama içi puan',
       factBought: 'Satın alınamaz',
       factTraded: 'Takas edilemez',
@@ -2982,13 +2982,13 @@ export const tr: Localized<EnMessages> = {
       notCash: 'Para değil',
       notCashBody: 'Satılamaz, paraya dönüştürülemez, kimseye gönderilemez.',
       notCrypto: 'Kripto para değil',
-      notCryptoBody: 'Zincir yok, piyasa yok. LangX’in içinde kalır.',
+      notCryptoBody: 'Zincir yok, piyasa yok. Tarseen’in içinde kalır.',
       notPro: 'Pro için ödeme yolu değil',
       notProBody: 'Pro bir abonelik. Jetonlar onun hiçbir kısmını açmaz.',
       faq: {
         crypto: 'Kripto para mı?',
         cryptoAnswer:
-          'Hayır. LangX içinde kazanıp harcadığın bir puan. Satın alınamaz, satılamaz, takas edilemez, stake edilemez ya da çekilemez, ve bu hiçbir zaman değişmeyecek.',
+          'Hayır. Tarseen içinde kazanıp harcadığın bir puan. Satın alınamaz, satılamaz, takas edilemez, stake edilemez ya da çekilemez, ve bu hiçbir zaman değişmeyecek.',
         price: 'Bir fiyatı var mı? Satın alabilir miyim?',
         priceAnswer:
           'Hayır. Fiyatı yok ve jeton satın almanın bir yolu yok; ne parayla ne de başka bir şeyle. Jetonları kazanırsın.',
@@ -3006,7 +3006,7 @@ export const tr: Localized<EnMessages> = {
         rank: 'Harcamak sıramı düşürür mü?',
         rankAnswer:
           'Hayır. Sıralamalar kazandığını sayar, bu yüzden harcamak seni asla aşağı düşürmez.',
-        before: 'LangX’i daha önce kullandım. Jetonlarım benimle geldi mi?',
+        before: 'Tarseen’i daha önce kullandım. Jetonlarım benimle geldi mi?',
         beforeAnswer:
           'Evet. Bakiyen yeni uygulamaya uysun diye bölünerek gelir; bölen {divisor}. Bu yüzden {divisor} jetonun altı sıfıra iner. Ayrıca {bonus} jetonluk bir tekrar hoş geldin bonusu alırsın.',
       },
@@ -3021,7 +3021,7 @@ export const tr: Localized<EnMessages> = {
     share: 'Linki paylaş',
     copy: 'Linki kopyala',
     copied: 'Link kopyalandı',
-    shareMessage: 'LangX’te benimle dil pratiği yap: {url}',
+    shareMessage: 'Tarseen’te benimle dil pratiği yap: {url}',
     howTitle: 'Nasıl çalışıyor',
     step1: 'Linkini, senin dilini öğrenen birine gönder.',
     step2: {
@@ -3098,7 +3098,7 @@ export const tr: Localized<EnMessages> = {
     bounty: 'Hata ödülü',
     reportReward: 'Bildirim ödülü',
     moderatorReward: 'Moderatör ödülü',
-    adminGift: "LangX'ten hediye",
+    adminGift: "Tarseen'ten hediye",
     proMonthly: 'Pro aylık hediyesi',
     echo: 'Echo oturumu',
   },
@@ -3117,7 +3117,7 @@ export const tr: Localized<EnMessages> = {
     taglineQalam: 'Mürekkep ve yazı aletleri; kamış kalemden mühür mumuna.',
     taglineTable: 'Başka bir yerden bir partnere anlatacağın on iki yemek.',
     taglineVenus:
-      'LangX’in kendi kedisi, herkese ücretsiz: merhaba, teşekkürler, kahkaha ve iyi geceler için altmış sticker.',
+      'Tarseen’in kendi kedisi, herkese ücretsiz: merhaba, teşekkürler, kahkaha ve iyi geceler için altmış sticker.',
     count: {
       one: '{count} sticker',
       other: '{count} sticker',
@@ -3604,7 +3604,7 @@ export const tr: Localized<EnMessages> = {
         one: '{formatted} gün üye ol',
         other: '{formatted} gün üye ol',
       },
-      origin: 'LangX v1’de bulunmuş ol',
+      origin: 'Tarseen v1’de bulunmuş ol',
       languages: {
         one: '{formatted} dilde pratik yap',
         other: '{formatted} dilde pratik yap',
@@ -3637,7 +3637,7 @@ export const tr: Localized<EnMessages> = {
       messages: 'Gönderdiğin her mesaj sayılır.',
       tokens: 'Şimdiye dek kazandığın her şey sayılır. Harcamak hiçbirini geri almaz.',
       veteran: 'Katıldığın günden itibaren sayılır.',
-      origin: 'LangX v1’de bulunanlar için.',
+      origin: 'Tarseen v1’de bulunanlar için.',
       languages:
         'Ana dillerin dışında, Echo’da pratik yaptığın ya da gönderi yazdığın diller sayılır.',
       calls: 'Bir arama 5 dakika ya da daha uzun sürdüğünde sayılır, kimin aradığı fark etmez.',
@@ -3670,7 +3670,7 @@ export const tr: Localized<EnMessages> = {
       },
       origin: {
         title: 'Early Adopter',
-        body: 'LangX v1’deydin.',
+        body: 'Tarseen v1’deydin.',
       },
       languages: {
         title: 'Diller',
@@ -3762,9 +3762,9 @@ export const tr: Localized<EnMessages> = {
 
   shared: {
     missingTitle: 'Burada bir şey yok',
-    missingBody: '@{handle} adında bir LangX profili yok.',
-    ctaBody: "{name} LangX'te dil pratiği yapıyor. Merhaba demek için katıl.",
-    ctaLabel: "LangX'i aç",
+    missingBody: '@{handle} adında bir Tarseen profili yok.',
+    ctaBody: "{name} Tarseen'te dil pratiği yapıyor. Merhaba demek için katıl.",
+    ctaLabel: "Tarseen'i aç",
     inviteBody: {
       one: '{name} seni davet etti. Kaydol, biriyle gerçek bir sohbet et, {total} jetonla başla; {name} {activation} kazanır — ücretli plana geçersen toplam {max}. Katılmak ücretsiz.',
       other:
@@ -3781,11 +3781,11 @@ export const tr: Localized<EnMessages> = {
 
   share: {
     cardTitle: 'Görsel olarak paylaş',
-    cardStreakCaption: { one: 'gün LangX serisi', other: 'gün LangX serisi' },
-    cardBadgeCaption: 'LangX’te kazanılan rozet',
+    cardStreakCaption: { one: 'gün Tarseen serisi', other: 'gün Tarseen serisi' },
+    cardBadgeCaption: 'Tarseen’te kazanılan rozet',
     cardProfileHeadline: 'Benimle dil pratiği yap',
     cardInviteHeadline: 'Benimle bir dil öğren',
-    cardProfileCaption: 'LangX’te beni bul',
+    cardProfileCaption: 'Tarseen’te beni bul',
     cardBody: 'Nereye gideceğini seç — kart ona göre çizilir.',
     shapeStory: 'Instagram / TikTok hikâye',
     shapeSquare: 'Instagram gönderisi',
@@ -3797,21 +3797,21 @@ export const tr: Localized<EnMessages> = {
     copiedText: 'Metin kopyalandı',
     profile: 'Profili paylaş',
     sendInChat: 'Bir sohbette gönder',
-    profileMessage: 'LangX’te {name} ile tanış: {url}',
-    postMessage: '“{excerpt}” — LangX’te {language} pratiği: {url}',
+    profileMessage: 'Tarseen’te {name} ile tanış: {url}',
+    postMessage: '“{excerpt}” — Tarseen’te {language} pratiği: {url}',
     streak: 'Serimi paylaş',
     streakMessage: {
-      one: 'LangX’te 🔥 {count} günlük seri. Benimle pratik yap: {url}',
-      other: 'LangX’te 🔥 {count} günlük seri. Benimle pratik yap: {url}',
+      one: 'Tarseen’te 🔥 {count} günlük seri. Benimle pratik yap: {url}',
+      other: 'Tarseen’te 🔥 {count} günlük seri. Benimle pratik yap: {url}',
     },
     leaderboardMessage: {
-      week: 'Bu hafta LangX’te {rank}. sıradayım. Benimle pratik yap: {url}',
-      month: 'Bu ay LangX’te {rank}. sıradayım. Benimle pratik yap: {url}',
-      year: 'Bu yıl LangX’te {rank}. sıradayım. Benimle pratik yap: {url}',
-      all: 'LangX’te tüm zamanlarda {rank}. sıradayım. Benimle pratik yap: {url}',
+      week: 'Bu hafta Tarseen’te {rank}. sıradayım. Benimle pratik yap: {url}',
+      month: 'Bu ay Tarseen’te {rank}. sıradayım. Benimle pratik yap: {url}',
+      year: 'Bu yıl Tarseen’te {rank}. sıradayım. Benimle pratik yap: {url}',
+      all: 'Tarseen’te tüm zamanlarda {rank}. sıradayım. Benimle pratik yap: {url}',
     },
-    badgeMessage: 'LangX’te “{label}” rozetini kazandım. Benimle pratik yap: {url}',
-    postMessageNoText: 'LangX’te bir {language} anı: {url}',
+    badgeMessage: 'Tarseen’te “{label}” rozetini kazandım. Benimle pratik yap: {url}',
+    postMessageNoText: 'Tarseen’te bir {language} anı: {url}',
   },
 
   linkDevice: {
@@ -3841,12 +3841,12 @@ export const tr: Localized<EnMessages> = {
     title: 'Kod tara',
     body: 'Kamerayı bilgisayardaki giriş koduna ya da bir arkadaşının profil koduna tut.',
     permissionTitle: 'Kamera izni gerekiyor',
-    permissionBody: 'LangX’in kodu okumak için kameraya ihtiyacı var. Hiçbir şey kaydedilmez.',
+    permissionBody: 'Tarseen’in kodu okumak için kameraya ihtiyacı var. Hiçbir şey kaydedilmez.',
     allow: 'Kameraya izin ver',
     openSettings: 'Ayarları aç',
-    unknown: 'Bu bir LangX kodu değil.',
+    unknown: 'Bu bir Tarseen kodu değil.',
     webOnly:
-      'Taramak için telefonunun kamerası gerekir. Telefonunda LangX’i aç ve Ayarlar’daki Kod tara’ya dokun.',
+      'Taramak için telefonunun kamerası gerekir. Telefonunda Tarseen’i aç ve Ayarlar’daki Kod tara’ya dokun.',
     typeInstead: 'Kodu elle gir',
   },
 
@@ -3935,10 +3935,10 @@ export const tr: Localized<EnMessages> = {
       one: 'Arama, karşı taraftan bir mesaj daha gelince açılır.',
       other: 'Arama, karşı taraftan {count} mesaj daha gelince açılır.',
     },
-    micNeeded: 'Aramalar için LangX’in mikrofona ihtiyacı var. İzin verip tekrar dene.',
+    micNeeded: 'Aramalar için Tarseen’in mikrofona ihtiyacı var. İzin verip tekrar dene.',
     cameraNeeded:
-      'Görüntülü aramalar için LangX’in kameraya ihtiyacı var. İzin ver ya da kamerasız cevapla.',
-    cameraBlocked: 'LangX kamerayı kullanamıyor. İzin verip tekrar dene.',
+      'Görüntülü aramalar için Tarseen’in kameraya ihtiyacı var. İzin ver ya da kamerasız cevapla.',
+    cameraBlocked: 'Tarseen kamerayı kullanamıyor. İzin verip tekrar dene.',
     callNow: 'Şimdi ara',
     callBack: 'Geri ara',
     callAgain: 'Tekrar ara',
@@ -4158,7 +4158,7 @@ export const tr: Localized<EnMessages> = {
     subscribe: 'Abone ol',
     startFreeTrial: 'Ücretsiz denemeyi başlat',
     eula: 'Kullanım Koşulları (EULA)',
-    planMark: 'LangX {plan}',
+    planMark: 'Tarseen {plan}',
     heroChats: 'İstediğin kadar {language} konuşanla tanış',
     heroChatsAny: 'İstediğin kadar yeni sohbet başlat',
     heroViewers: 'Profiline kimin baktığını gör',
@@ -4250,7 +4250,7 @@ export const tr: Localized<EnMessages> = {
   giftCode: {
     link: 'Hediye kodun var mı?',
     title: 'Hediye kodunu kullan',
-    body: 'Hediye kodu sana aylarca LangX Pro verir. Kodu aldığın gibi yaz — büyük küçük harf fark etmez.',
+    body: 'Hediye kodu sana aylarca Tarseen Pro verir. Kodu aldığın gibi yaz — büyük küçük harf fark etmez.',
     label: 'Hediye kodu',
     redeem: 'Kullan',
     close: 'Kapat',
@@ -4284,7 +4284,7 @@ export const tr: Localized<EnMessages> = {
     showsStreak: 'Seri',
     unread: 'Okunmamış',
     nothingUnread: 'Okunmamış yok',
-    openOnPhone: 'LangX’i telefonunda aç',
+    openOnPhone: 'Tarseen’i telefonunda aç',
     phoneNotReachable: 'Telefon erişilebilir değil',
     reply: 'Yanıtla',
     sending: 'Gönderiliyor…',
@@ -4334,7 +4334,7 @@ export const tr: Localized<EnMessages> = {
   },
   recap: {
     meTitle: '{month} özetin',
-    meBody: 'LangX’teki ayın, paylaşmaya hazır.',
+    meBody: 'Tarseen’teki ayın, paylaşmaya hazır.',
     messages: {
       one: '{count} mesaj',
       other: '{count} mesaj',
@@ -4345,15 +4345,15 @@ export const tr: Localized<EnMessages> = {
     },
     quiet: 'Sakin bir aydı. Yenisi çoktan başladı.',
     share: 'Ayımı paylaş',
-    cardCaption: 'LangX’teki ayım',
-    shareMessage: 'LangX’te {month}: {messages}, {reviews}. Benimle pratik yap: {url}',
+    cardCaption: 'Tarseen’teki ayım',
+    shareMessage: 'Tarseen’te {month}: {messages}, {reviews}. Benimle pratik yap: {url}',
     failed: 'Özet yüklenemedi.',
     year: {
       meTitle: '{year} özetin',
-      meBody: 'LangX’teki yılın, paylaşmaya hazır.',
+      meBody: 'Tarseen’teki yılın, paylaşmaya hazır.',
       quiet: 'Sakin bir yıldı. Yenisi tek bir mesajla başlar.',
       share: 'Yılımı paylaş',
-      cardCaption: 'LangX’teki yılım',
+      cardCaption: 'Tarseen’teki yılım',
       introKicker: 'Yılın',
       introLine: 'İki dilde geçen bir yıl. İşte seninki.',
       activeDaysLine: {
@@ -4482,7 +4482,7 @@ export const tr: Localized<EnMessages> = {
     reportA11y: 'Bu yanıtı bildir',
     reportTitle: 'Bu yanıt bildirilsin mi?',
     reportBody:
-      'LangX ekibi bu yanıtı (hakkında olduğu sözleri alıntılayabilir) ve onu hangi Copilot yardımının yazdığını görecek. Karşı tarafa hiçbir şey gönderilmez.',
+      'Tarseen ekibi bu yanıtı (hakkında olduğu sözleri alıntılayabilir) ve onu hangi Copilot yardımının yazdığını görecek. Karşı tarafa hiçbir şey gönderilmez.',
     reportIncludeQuestion: 'Yazdığını da gönder',
     reportChatNotSent: 'Sohbetinden başka hiçbir şey onunla birlikte gönderilmez.',
     reportSend: 'Bildirimi gönder',
@@ -4568,7 +4568,7 @@ export const tr: Localized<EnMessages> = {
         '{settings} → {privacy} → {copilot}. Artık senden hiçbir şey yapay zekâ sağlayıcısına gitmez.',
       trustReport: 'Bir yanıtı bildirebilirsin',
       trustReportBody:
-        'Herhangi bir yanıtta “{report}” seçeneğine dokun. LangX ekibi görür; partnerin görmez.',
+        'Herhangi bir yanıtta “{report}” seçeneğine dokun. Tarseen ekibi görür; partnerin görmez.',
       accountTitle: 'Copilot hesabı',
       accountSoon: 'Yakında',
       accountClosed:
@@ -4607,13 +4607,13 @@ export const tr: Localized<EnMessages> = {
   venus: {
     page: {
       title: 'Venus',
-      tagline: 'LangX’in kendi kedisi. Stickerları herkese ücretsiz.',
+      tagline: 'Tarseen’in kendi kedisi. Stickerları herkese ücretsiz.',
       factVideos: 'Seri videoları',
       factVideosSoon: 'Videolar yakında',
       factFree: 'Ücretsiz',
       watchIntro: 'Tanıtımı izle',
       whoTitle: 'O kim',
-      whoBody: 'Venus, LangX’in kedisi ve maskotu. Gerisini stickerları anlatıyor.',
+      whoBody: 'Venus, Tarseen’in kedisi ve maskotu. Gerisini stickerları anlatıyor.',
       doesTitle: 'Ne yapıyor',
       videosTitle: 'Günün için bir video',
       videosBody:
@@ -4638,12 +4638,12 @@ export const tr: Localized<EnMessages> = {
       },
       linkTitle: 'langx.io’da Venus hakkında daha fazlası',
       qWho: 'Venus kim?',
-      aWho: 'LangX’in kedisi ve maskotu. Sticker paketi her hesapla birlikte gelir; yani en baştan sticker klavyende.',
+      aWho: 'Tarseen’in kedisi ve maskotu. Sticker paketi her hesapla birlikte gelir; yani en baştan sticker klavyende.',
       qWhenSoon: 'Videolar ne zaman geliyor?',
       aWhenSoon: 'Henüz çıkmadılar. Çıktıklarında onları burada ve seri sayfanda bulacaksın.',
       qWhen: 'Yeni video ne zaman gelir?',
       aWhen:
-        'Günün sayıldığı anda. LangX’i açtığın ya da pratik yaptığın gün sayılır. Video ilk seferinde kendiliğinden açılır ve günün geri kalanında seri sayfanda durur. Çok uzun bir seri, videosu olan son günü geçebilir.',
+        'Günün sayıldığı anda. Tarseen’i açtığın ya da pratik yaptığın gün sayılır. Video ilk seferinde kendiliğinden açılır ve günün geri kalanında seri sayfanda durur. Çok uzun bir seri, videosu olan son günü geçebilir.',
       qMissed: 'Kaçırdığım günleri izleyebilir miyim?',
       aMissed:
         'En uzun serine kadar her günü, bu sayfadan. Henüz ulaşmadığın günler sen oraya varana kadar kilitli kalır.',
@@ -4654,7 +4654,7 @@ export const tr: Localized<EnMessages> = {
       aShare:
         'Evet. Video bittiğinde hikâyene ekle, bir arkadaşına gönder ya da kaydet. Dosya paylaşamayan bir tarayıcıda video bunun yerine indirilir.',
       qLanguage: 'Videolar benim dilimde mi?',
-      aLanguage: 'Evet. LangX hangi dildeyse o dilde oynarlar.',
+      aLanguage: 'Evet. Tarseen hangi dildeyse o dilde oynarlar.',
       qFree: 'Stickerları ücretsiz mi?',
       aFree: {
         one: 'Evet. {count} sticker en baştan her hesapla birlikte gelir.',
@@ -4662,21 +4662,21 @@ export const tr: Localized<EnMessages> = {
       },
       qOtherApps: 'Stickerlarını başka uygulamalarda kullanabilir miyim?',
       aOtherAppsBoth:
-        'Yukarıdaki düğmeler stickerlarını WhatsApp’a ve Telegram’a ekler. LangX’te her biri her sohbette çalışır.',
+        'Yukarıdaki düğmeler stickerlarını WhatsApp’a ve Telegram’a ekler. Tarseen’te her biri her sohbette çalışır.',
       aOtherAppsWhatsApp:
-        'Telefonunda WhatsApp varsa yukarıdaki düğme stickerlarını oraya ekler. LangX’te her biri her sohbette çalışır.',
+        'Telefonunda WhatsApp varsa yukarıdaki düğme stickerlarını oraya ekler. Tarseen’te her biri her sohbette çalışır.',
       aOtherAppsWhatsAppPhone:
-        'WhatsApp yüklü bir telefonda, LangX uygulamasındaki bu sayfada stickerlarını WhatsApp’a ekleyen bir düğme var. LangX’te her biri her sohbette çalışır.',
+        'WhatsApp yüklü bir telefonda, Tarseen uygulamasındaki bu sayfada stickerlarını WhatsApp’a ekleyen bir düğme var. Tarseen’te her biri her sohbette çalışır.',
       aOtherAppsTelegram:
-        'Yukarıdaki düğme stickerlarını Telegram’a ekler. LangX’te her biri her sohbette çalışır.',
+        'Yukarıdaki düğme stickerlarını Telegram’a ekler. Tarseen’te her biri her sohbette çalışır.',
       aOtherAppsTelegramWhatsAppPhone:
-        'Yukarıdaki düğme stickerlarını Telegram’a ekler. WhatsApp yüklü bir telefonda, LangX uygulamasındaki bu sayfada WhatsApp için de bir düğme var. LangX’te her biri her sohbette çalışır.',
-      aOtherAppsChats: 'Uygulamadan henüz değil. LangX’te her biri her sohbette çalışır.',
+        'Yukarıdaki düğme stickerlarını Telegram’a ekler. WhatsApp yüklü bir telefonda, Tarseen uygulamasındaki bu sayfada WhatsApp için de bir düğme var. Tarseen’te her biri her sohbette çalışır.',
+      aOtherAppsChats: 'Uygulamadan henüz değil. Tarseen’te her biri her sohbette çalışır.',
     },
     strip: {
       title: 'Venus’un videoları',
       seeAll: 'Tümünü gör',
-      linkBody: 'LangX’in kedisi ve serin için yaptıkları',
+      linkBody: 'Tarseen’in kedisi ve serin için yaptıkları',
       today: 'Bugün',
       day: '{day}. gün',
       todayNew: 'Bugünün videosu, {day}. gün, henüz izlenmedi',

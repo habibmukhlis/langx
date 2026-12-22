@@ -59,11 +59,11 @@ export function meetingIcs(event: MeetingEvent, now = new Date()): string {
     'VERSION:2.0',
     // Required by the spec, and the one place the app names itself in a file
     // somebody else's calendar will keep.
-    'PRODID:-//LangX//Language exchange//EN',
+    'PRODID:-//Tarseen//Language exchange//EN',
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    `UID:${event.uid}@langx.io`,
+    `UID:${event.uid}@tarseen.alhaq.uk`,
     `DTSTAMP:${stamp(now)}`,
     `DTSTART:${stamp(event.startsAt)}`,
     `DTEND:${stamp(end)}`,

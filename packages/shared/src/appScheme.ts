@@ -12,8 +12,8 @@
  * `trustedOrigins` (`apps/api/src/auth.ts`) — the OAuth redirect back into
  * the app is rejected unless the API trusts the scheme it's redirecting to.
  */
-export const APP_SCHEME = 'langx'
-export const V1_URL_SCHEME = 'tech.newchapter.languagexchange'
+export const APP_SCHEME = 'tarseen'
+export const V1_URL_SCHEME = 'com.alhaq.tarseen'
 export const APP_SCHEMES = [APP_SCHEME, V1_URL_SCHEME] as const
 
 /**

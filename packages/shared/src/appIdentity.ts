@@ -29,8 +29,8 @@
  */
 
 /** Identical on both platforms, and identical to v1. Note the capital X. */
-export const IOS_BUNDLE_ID = 'tech.newchapter.languageXchange'
-export const ANDROID_PACKAGE = 'tech.newchapter.languageXchange'
+export const IOS_BUNDLE_ID = 'com.alhaq.tarseen'
+export const ANDROID_PACKAGE = 'com.alhaq.tarseen'
 
 /** Apple Developer team. Public — it is half of every app ID Apple publishes. */
 export const APPLE_TEAM_ID = '8F63M4JH8P'
@@ -56,7 +56,7 @@ export const IOS_APP_ID = `${APPLE_TEAM_ID}.${IOS_BUNDLE_ID}`
  * opens the app for someone who has it opens the same page for someone who
  * does not.
  */
-export const APP_LINK_HOST = 'app.langx.io'
+export const APP_LINK_HOST = 'tarseen.alhaq.uk'
 
 /**
  * Where the web build is actually served, and therefore what a shared link
@@ -75,7 +75,7 @@ export const APP_LINK_HOST = 'app.langx.io'
  * this comment used to describe, and this line is the one it said would
  * change.
  */
-export const WEB_HOST = 'app.langx.io'
+export const WEB_HOST = 'tarseen.alhaq.uk'
 
 /**
  * Any screen of the web build, as a link a mail client can follow.
